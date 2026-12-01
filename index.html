@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multibrary — Unified PC Game Launcher & Official Price Tracker</title>
+  <meta name="description" content="Organize your Steam, Epic, GOG, Battle.net, and Xbox games in one place, track your backlog, and compare official deals." />
+  <!-- extra -->
+
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --border: #232b3e;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-glow: rgba(99, 102, 241, 0.35);
+      --emerald: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #161d31 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      background: linear-gradient(90deg, #818cf8, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .badge {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--emerald);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      font-weight: 600;
+    }
+    .hero {
+      text-align: center;
+      padding: 4.5rem 1rem 3rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin: 0 auto 2rem;
+    }
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 0.65rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 8px 25px var(--accent-glow);
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.9rem;
+      padding: 1.5rem;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+      color: #e2e8f0;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: auto;
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">MULTIBRARY</div>
+      <span class="badge">PC Desktop Launcher · v0.1.5</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>All Your PC Games & Official Deals in One Place</h1>
+        <p>
+          Multibrary unifies your Steam, Epic Games, GOG, Battle.net, and Xbox libraries into a fast,
+          privacy-first desktop launcher with backlog tracking, live social presence, and an official store price comparison engine.
+        </p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="https://github.com/ElColegaDevJr/multibrary-releases/releases" target="_blank" rel="noopener noreferrer">
+            Download for Windows
+          </a>
+          <a class="btn btn-secondary" href="#features">
+            Explore Features
+          </a>
+        </div>
+      </section>
+
+      <section id="features" class="grid">
+        <article class="card">
+          <h3>Multi-Store Library & Backlog</h3>
+          <p>Automatically detect installed games across major PC launchers, track local playtime, manage duplicates, and organize your backlog status.</p>
+        </article>
+        <article class="card">
+          <h3>Official Deal & Wishlist Comparison</h3>
+          <p>Compare historical lows and active discounts exclusively across authorized digital retailers including Fanatical, GOG, Green Man Gaming, Humble, and Steam.</p>
+        </article>
+        <article class="card">
+          <h3>Live Social & Collection Stats</h3>
+          <p>Share real-time game activity with friends, showcase your top 4 titles, unlock collector milestones, and analyze your library statistics.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>Multibrary © 2026 · Built by ElColegaDevJr · Official store links may include affiliate partnerships at no extra cost to users.</p>
+  </footer>
+</body>
+</html>
