@@ -6,7 +6,7 @@
     en: {
       "meta.title": "Multibrary — Unified PC Game Launcher & Kinguin Deals Tracker",
       "meta.description": "Organize your Steam, Epic, GOG, Battle.net, and Xbox games in one place, track your backlog, and browse live Kinguin digital key deals.",
-      "header.badge": "PC Desktop Launcher · v0.1.8",
+      "header.badge": "PC Desktop Launcher · v0.1.9",
       "header.langAria": "Select language",
       "hero.title": "All Your PC Games & Kinguin Deals in One Place",
       "hero.subtitle": "Multibrary unifies your Steam, Epic Games, GOG, Battle.net, and Xbox libraries into a fast, privacy-first desktop launcher with backlog tracking, live social presence, and real-time EUR deal tracking on Kinguin.",
@@ -75,7 +75,7 @@
     es: {
       "meta.title": "Multibrary — Lanzador Universal de PC y Ofertas en Kinguin",
       "meta.description": "Organiza tus juegos de Steam, Epic, GOG, Battle.net y Xbox en un solo lugar, controla tu backlog y descubre ofertas reales de claves digitales en Kinguin.",
-      "header.badge": "Lanzador de Escritorio PC · v0.1.8",
+      "header.badge": "Lanzador de Escritorio PC · v0.1.9",
       "header.langAria": "Seleccionar idioma",
       "hero.title": "Todos tus juegos de PC y ofertas de Kinguin en un solo lugar",
       "hero.subtitle": "Multibrary unifica tus bibliotecas de Steam, Epic Games, GOG, Battle.net y Xbox en un lanzador rápido y privado con control de backlog, actividad social en vivo y seguimiento de precios reales en EUR en Kinguin.",
@@ -144,7 +144,7 @@
     pt: {
       "meta.title": "Multibrary — Launcher Unificado para PC e Ofertas na Kinguin",
       "meta.description": "Organize seus jogos do Steam, Epic, GOG, Battle.net e Xbox em um só lugar, acompanhe seu backlog e encontre ofertas reais na Kinguin.",
-      "header.badge": "Launcher de Desktop PC · v0.1.8",
+      "header.badge": "Launcher de Desktop PC · v0.1.9",
       "header.langAria": "Selecionar idioma",
       "hero.title": "Todos os seus jogos de PC e ofertas da Kinguin em um só lugar",
       "hero.subtitle": "O Multibrary unifica suas bibliotecas do Steam, Epic Games, GOG, Battle.net e Xbox em um launcher rápido e focado em privacidade, com controle de backlog, presença social ao vivo e preços em EUR em tempo real na Kinguin.",
@@ -213,7 +213,7 @@
     fr: {
       "meta.title": "Multibrary — Lanceur PC Unifié & Bons Plans Kinguin",
       "meta.description": "Regroupez vos jeux Steam, Epic, GOG, Battle.net et Xbox au même endroit, gérez votre backlog et suivez les offres de clés PC sur Kinguin.",
-      "header.badge": "Lanceur Bureau PC · v0.1.8",
+      "header.badge": "Lanceur Bureau PC · v0.1.9",
       "header.langAria": "Choisir la langue",
       "hero.title": "Tous vos jeux PC et offres Kinguin au même endroit",
       "hero.subtitle": "Multibrary réunit vos bibliothèques Steam, Epic Games, GOG, Battle.net et Xbox dans un lanceur rapide et respectueux de votre vie privée, avec suivi de backlog, présence sociale en direct et tarifs EUR en temps réel sur Kinguin.",
@@ -282,7 +282,7 @@
     de: {
       "meta.title": "Multibrary — Einheitlicher PC-Launcher & Kinguin-Angebote",
       "meta.description": "Verwalte Steam-, Epic-, GOG-, Battle.net- und Xbox-Spiele an einem Ort, verfolge dein Backlog und entdecke aktuelle Kinguin-Keys.",
-      "header.badge": "PC-Desktop-Launcher · v0.1.8",
+      "header.badge": "PC-Desktop-Launcher · v0.1.9",
       "header.langAria": "Sprache auswählen",
       "hero.title": "Alle deine PC-Spiele & Kinguin-Deals an einem Ort",
       "hero.subtitle": "Multibrary vereint deine Bibliotheken von Steam, Epic Games, GOG, Battle.net und Xbox in einem schnellen, datenschutzfreundlichen Desktop-Launcher mit Backlog-Tracking, Live-Freundesstatus und aktuellen EUR-Preisen auf Kinguin.",
@@ -351,7 +351,7 @@
     it: {
       "meta.title": "Multibrary — Launcher PC Unificato e Offerte Kinguin",
       "meta.description": "Organizza i tuoi giochi Steam, Epic, GOG, Battle.net e Xbox in un unico posto, gestisci il backlog e scopri offerte reali su Kinguin.",
-      "header.badge": "Launcher Desktop PC · v0.1.8",
+      "header.badge": "Launcher Desktop PC · v0.1.9",
       "header.langAria": "Seleziona la lingua",
       "hero.title": "Tutti i tuoi giochi PC e le offerte Kinguin in un unico posto",
       "hero.subtitle": "Multibrary unifica le tue librerie Steam, Epic Games, GOG, Battle.net e Xbox in un launcher veloce e attento alla privacy, con gestione del backlog, presenza social dal vivo e prezzi in EUR aggiornati su Kinguin.",
@@ -420,7 +420,7 @@
     ja: {
       "meta.title": "Multibrary — 統合PCゲームランチャー＆Kinguinセール情報",
       "meta.description": "Steam・Epic・GOG・Battle.net・XboxのPCゲームを一元管理し、積みゲー整理やKinguinのリアルタイム割引情報をチェック。",
-      "header.badge": "PCデスクトップランチャー · v0.1.8",
+      "header.badge": "PCデスクトップランチャー · v0.1.9",
       "header.langAria": "言語を選択",
       "hero.title": "すべてのPCゲームとKinguinのセールをひとつの場所に",
       "hero.subtitle": "MultibraryはSteam、Epic Games、GOG、Battle.net、Xboxのライブラリを高速でプライバシー重視のデスクトップランチャーに統合し、積みゲー管理・フレンドのリアルタイム状況・Kinguinの最新ユーロ価格を提供します。",
