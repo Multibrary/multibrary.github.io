@@ -12,12 +12,55 @@
       "hero.subtitle": "Multibrary unifies your Steam, Epic Games, GOG, Battle.net, and Xbox libraries into a fast, privacy-first desktop launcher with backlog tracking, live social presence, and real-time EUR deal tracking on Kinguin.",
       "hero.ctaDownload": "Download for Windows",
       "hero.ctaFeatures": "Explore Features",
-      "feature1.title": "Multi-Store Library & Backlog",
-      "feature1.desc": "Automatically detect installed games across major PC launchers, track local playtime, manage duplicates, and organize your backlog status.",
-      "feature2.title": "Kinguin Deals & Wishlist Tracker",
-      "feature2.desc": "Track real-time EUR prices, verified discounts, and wishlist alerts for PC digital keys on Kinguin directly from your desktop library.",
-      "feature3.title": "Live Social & Collection Stats",
-      "feature3.desc": "Share real-time game activity with friends, showcase your top 4 titles, unlock collector milestones, and analyze your library statistics.",
+
+      "showcase.kicker": "App Preview",
+      "showcase.title": "Explore Multibrary Up Close",
+      "showcase.subtitle": "Browse 12 real interface screenshots: unified library, progressive prestige, dynamic themes, and Kinguin deals.",
+      "showcase.prevAria": "Previous screenshot",
+      "showcase.nextAria": "Next screenshot",
+      "showcase.zoomHint": "Click to expand",
+      "showcase.closeAria": "Close lightbox",
+
+      "screen.1.title": "Unified Library & Achievements Panel",
+      "screen.1.desc": "All your Steam, Epic, GOG, EA, and Ubisoft games in one place alongside your live achievements and progress.",
+      "screen.2.title": "Profile & Progressive Prestige",
+      "screen.2.desc": "Showcase your top games, badges, global statistics, and an Overwatch-inspired level frame with laurels and stars.",
+      "screen.3.title": "Kinguin Deals Tracker",
+      "screen.3.desc": "Browse thousands of verified offers, sort by highest discount, and save favorites straight to your wishlist.",
+      "screen.4.title": "Social Network & Friend Code",
+      "screen.4.desc": "Share your unique friend code, organize contacts by launcher, and check who is online across each platform.",
+      "screen.5.title": "Native 7-Language Interface",
+      "screen.5.desc": "Instant localization across 7 languages for a seamless global desktop experience.",
+      "screen.6.title": "Avatar Frames Collection",
+      "screen.6.desc": "Unlock and equip dozens of animated and themed avatar frames as you level up and hit collector milestones.",
+      "screen.7.title": "Detailed Collection Statistics",
+      "screen.7.desc": "Analyze total hours played, store distribution, achievement completion rate, and library growth over time.",
+      "screen.8.title": "Custom Banner Editor (X / Y & GIFs)",
+      "screen.8.desc": "Upload your own images or animated GIFs and fine-tune their framing on both X and Y axes.",
+      "screen.9.title": "Banner Perimeter Frames",
+      "screen.9.desc": "Pair custom backgrounds with exclusive animated borders aligned seamlessly with your profile avatar.",
+      "screen.10.title": "Instant Deal Finder",
+      "screen.10.desc": "Discover historic discounts like Cyberpunk 2077 at 75% off directly inside the built-in deals catalog.",
+      "screen.11.title": "Dynamic Themes: Soft Petal",
+      "screen.11.desc": "Transform the entire launcher palette in real time with airy, high-legibility light styles.",
+      "screen.12.title": "Dynamic Themes: Velvet Sakura",
+      "screen.12.desc": "Personalize your workspace with sleek dark finishes and high-contrast glowing accents.",
+
+      "feat.heading": "Everything Built Into Multibrary",
+      "feat.subtitle": "Designed to unify your PC stores, protect your privacy, and elevate your game collection.",
+      "feat.1.title": "Unified Library + GOG Local Sync",
+      "feat.1.desc": "Organize Steam, Epic, GOG, Battle.net, EA, Ubisoft, and Xbox titles together with safe local GOG Galaxy sync for friends, hours, and achievements.",
+      "feat.2.title": "Live Achievements & Progress Sidebar",
+      "feat.2.desc": "Track global stats, your latest 3 unlocked trophies across Multibrary, Steam, and GOG, backlog counters, and live friends at a glance.",
+      "feat.3.title": "Prestige Frames & Full Customization",
+      "feat.3.desc": "Progressive Overwatch-inspired level frames with laurels and stars, animated avatar borders, dynamic visual themes, and X/Y banner & GIF editing.",
+      "feat.4.title": "Kinguin Deals Tracker",
+      "feat.4.desc": "Browse verified lowest EUR prices, real discount percentages, and wishlist price tracking for PC digital keys directly from your library.",
+      "feat.5.title": "Cross-Platform Social Presence",
+      "feat.5.desc": "Share your unique friend code, organize contacts by launcher, showcase your top 4 games, and see who is online or playing in real time.",
+      "feat.6.title": "Native, Lightweight & 7 Languages",
+      "feat.6.desc": "Powered by Tauri and Rust for minimal memory footprint on Windows, local-first storage, and instant support in 7 languages.",
+
       "footer.copy": "Multibrary © 2026 · Built by ElColegaDevJr · Kinguin deal links may include affiliate partnerships at no extra cost to users."
     },
     es: {
@@ -29,12 +72,55 @@
       "hero.subtitle": "Multibrary unifica tus bibliotecas de Steam, Epic Games, GOG, Battle.net y Xbox en un lanzador rápido y privado con control de backlog, actividad social en vivo y seguimiento de precios reales en EUR en Kinguin.",
       "hero.ctaDownload": "Descargar para Windows",
       "hero.ctaFeatures": "Explorar funciones",
-      "feature1.title": "Biblioteca Multi-Tienda y Backlog",
-      "feature1.desc": "Detecta automáticamente tus juegos instalados en los principales lanzadores de PC, registra tu tiempo de juego, gestiona duplicados y organiza tu backlog.",
-      "feature2.title": "Ofertas en Kinguin y Lista de Deseados",
-      "feature2.desc": "Consulta precios mínimos en EUR en tiempo real, descuentos verificados y alertas de tu lista de deseados para claves digitales de PC en Kinguin desde tu biblioteca.",
-      "feature3.title": "Social en Vivo y Estadísticas",
-      "feature3.desc": "Comparte a qué juegas en tiempo real con tus amigos, presume de tus 4 títulos favoritos, desbloquea logros y marcos y analiza tus estadísticas.",
+
+      "showcase.kicker": "Vista Previa de la App",
+      "showcase.title": "Explora Multibrary por dentro",
+      "showcase.subtitle": "Recorre las 12 capturas reales de la interfaz: biblioteca unificada, prestigio evolutivo, temas dinámicos y ofertas en Kinguin.",
+      "showcase.prevAria": "Captura anterior",
+      "showcase.nextAria": "Siguiente captura",
+      "showcase.zoomHint": "Clic para ampliar",
+      "showcase.closeAria": "Cerrar vista ampliada",
+
+      "screen.1.title": "Biblioteca Unificada y Panel de Logros",
+      "screen.1.desc": "Todos tus juegos de Steam, Epic, GOG, EA y Ubisoft en un solo lugar junto a tus logros y progreso en tiempo real.",
+      "screen.2.title": "Perfil y Prestigio Evolutivo",
+      "screen.2.desc": "Vitrina de juegos destacados, insignias, estadísticas globales y marco de nivel con laureles y estrellas tipo Overwatch.",
+      "screen.3.title": "Rastreador de Ofertas Kinguin",
+      "screen.3.desc": "Explora miles de ofertas verificadas, filtra por mayor descuento y guarda tus favoritos en tu lista de deseos.",
+      "screen.4.title": "Red Social y Código de Amigo",
+      "screen.4.desc": "Comparte tu código único, organiza tus contactos por lanzador y consulta quién está conectado en cada plataforma.",
+      "screen.5.title": "Multilingüismo Nativo",
+      "screen.5.desc": "Interfaz traducida al instante en 7 idiomas para una experiencia global sin barreras.",
+      "screen.6.title": "Colección de Marcos de Avatar",
+      "screen.6.desc": "Desbloquea y equipa decenas de marcos animados y temáticos subiendo de nivel o completando hitos.",
+      "screen.7.title": "Estadísticas Detalladas de Colección",
+      "screen.7.desc": "Analiza tus horas jugadas, distribución por tienda, tasa de logros y evolución de tu biblioteca.",
+      "screen.8.title": "Editor de Banner Personalizado (X / Y y GIF)",
+      "screen.8.desc": "Sube tus propias imágenes o GIFs animados y ajusta su encuadre exacto en los ejes X e Y.",
+      "screen.9.title": "Marcos de Encuadre para Banner",
+      "screen.9.desc": "Combina tus fondos con bordes y estructuras exclusivas sincronizadas con tu avatar.",
+      "screen.10.title": "Buscador Instantáneo de Ofertas",
+      "screen.10.desc": "Encuentra rebajas históricas como Cyberpunk 2077 al -75 % directamente desde el catálogo integrado.",
+      "screen.11.title": "Temas Dinámicos: Pétalo Suave",
+      "screen.11.desc": "Transforma toda la paleta visual del lanzador en tiempo real con estilos claros y suaves.",
+      "screen.12.title": "Temas Dinámicos: Sakura Terciopelo",
+      "screen.12.desc": "Personaliza el ambiente con acabados oscuros elegantes y acentos en contraste.",
+
+      "feat.heading": "Todo lo que incluye Multibrary",
+      "feat.subtitle": "Diseñado para unir tus tiendas de PC, proteger tu privacidad y sacar el máximo partido a tu colección.",
+      "feat.1.title": "Biblioteca Unificada + GOG Local Sync",
+      "feat.1.desc": "Organiza Steam, Epic, GOG, Battle.net, EA, Ubisoft y Xbox juntos con sincronización local segura de amigos, horas y logros de GOG Galaxy.",
+      "feat.2.title": "Panel Lateral de Logros y Progreso en Vivo",
+      "feat.2.desc": "Consulta estadísticas globales, tus 3 últimos logros desbloqueados (Multibrary, Steam y GOG), progreso de backlog y amigos en línea al instante.",
+      "feat.3.title": "Marcos de Prestigio y Personalización Total",
+      "feat.3.desc": "Marcos evolutivos tipo Overwatch con laureles y estrellas, marcos de avatar animados, temas visuales dinámicos y editor de banners y GIFs en X/Y.",
+      "feat.4.title": "Rastreador de Ofertas Kinguin",
+      "feat.4.desc": "Consulta precios mínimos verificados en EUR, porcentajes de descuento reales y seguimiento de ofertas para tu lista de deseos desde tu biblioteca.",
+      "feat.5.title": "Presencia Social Multiplataforma",
+      "feat.5.desc": "Comparte tu código único de amigo, organiza tus contactos por lanzador, destaca tus 4 juegos favoritos y mira quién juega en tiempo real.",
+      "feat.6.title": "Nativo, Ligero y en 7 Idiomas",
+      "feat.6.desc": "Desarrollado con Tauri y Rust para consumir el mínimo en Windows, con datos locales primero y traducción completa en 7 idiomas.",
+
       "footer.copy": "Multibrary © 2026 · Creado por ElColegaDevJr · Los enlaces de Kinguin pueden incluir afiliación sin coste adicional para el usuario."
     },
     pt: {
@@ -46,12 +132,55 @@
       "hero.subtitle": "O Multibrary unifica suas bibliotecas do Steam, Epic Games, GOG, Battle.net e Xbox em um launcher rápido e focado em privacidade, com controle de backlog, presença social ao vivo e preços em EUR em tempo real na Kinguin.",
       "hero.ctaDownload": "Baixar para Windows",
       "hero.ctaFeatures": "Explorar recursos",
-      "feature1.title": "Biblioteca Multi-Lojas e Backlog",
-      "feature1.desc": "Detecte automaticamente jogos instalados nos principais launchers de PC, acompanhe seu tempo de jogo local, gerencie duplicatas e organize seu backlog.",
-      "feature2.title": "Ofertas da Kinguin e Lista de Desejos",
-      "feature2.desc": "Acompanhe preços mínimos em EUR em tempo real, descontos verificados e alertas de preço para chaves digitais de PC na Kinguin diretamente do seu launcher.",
-      "feature3.title": "Social ao Vivo e Estatísticas",
-      "feature3.desc": "Compartilhe sua atividade de jogo em tempo real com amigos, exiba seus 4 títulos favoritos, desbloqueie conquistas e analise as estatísticas da sua coleção.",
+
+      "showcase.kicker": "Prévia do App",
+      "showcase.title": "Explore o Multibrary por dentro",
+      "showcase.subtitle": "Navegue por 12 capturas reais da interface: biblioteca unificada, prestígio evolutivo, temas dinâmicos e ofertas na Kinguin.",
+      "showcase.prevAria": "Captura anterior",
+      "showcase.nextAria": "Próxima captura",
+      "showcase.zoomHint": "Clique para ampliar",
+      "showcase.closeAria": "Fechar visualização",
+
+      "screen.1.title": "Biblioteca Unificada e Painel de Conquistas",
+      "screen.1.desc": "Todos os seus jogos do Steam, Epic, GOG, EA e Ubisoft em um só lugar junto com conquistas e progresso em tempo real.",
+      "screen.2.title": "Perfil e Prestígio Evolutivo",
+      "screen.2.desc": "Vitrine com seus jogos favoritos, insígnias, estatísticas globais e moldura de nível com louros e estrelas estilo Overwatch.",
+      "screen.3.title": "Rastreador de Ofertas Kinguin",
+      "screen.3.desc": "Explore milhares de ofertas verificadas, ordene pelo maior desconto e salve favoritos na sua lista de desejos.",
+      "screen.4.title": "Rede Social e Código de Amigo",
+      "screen.4.desc": "Compartilhe seu código exclusivo, organize contatos por launcher e veja quem está online em cada plataforma.",
+      "screen.5.title": "Multilíngue Nativo em 7 Idiomas",
+      "screen.5.desc": "Interface traduzida instantaneamente em 7 idiomas para uma experiência global sem barreiras.",
+      "screen.6.title": "Coleção de Molduras de Avatar",
+      "screen.6.desc": "Desbloqueie e equipe dezenas de molduras animadas e temáticas ao subir de nível e concluir marcos.",
+      "screen.7.title": "Estatísticas Detalhadas da Coleção",
+      "screen.7.desc": "Analise suas horas jogadas, distribuição por loja, taxa de conquistas e evolução da sua biblioteca.",
+      "screen.8.title": "Editor de Banner Personalizado (X / Y e GIF)",
+      "screen.8.desc": "Envie suas próprias imagens ou GIFs animados e ajuste o enquadramento exato nos eixos X e Y.",
+      "screen.9.title": "Molduras de Contorno para Banner",
+      "screen.9.desc": "Combine seus fundos com bordas e estruturas exclusivas sincronizadas com o seu avatar.",
+      "screen.10.title": "Buscador Instantâneo de Ofertas",
+      "screen.10.desc": "Encontre descontos históricos como Cyberpunk 2077 com 75% off diretamente no catálogo integrado.",
+      "screen.11.title": "Temas Dinâmicos: Pétala Suave",
+      "screen.11.desc": "Transforme toda a paleta visual do launcher em tempo real com estilos claros e suaves.",
+      "screen.12.title": "Temas Dinâmicos: Sakura Veludo",
+      "screen.12.desc": "Personalize o visual com acabamentos escuros elegantes e destaques em contraste.",
+
+      "feat.heading": "Tudo o que o Multibrary oferece",
+      "feat.subtitle": "Projetado para unir suas lojas de PC, proteger sua privacidade e valorizar sua coleção.",
+      "feat.1.title": "Biblioteca Unificada + GOG Local Sync",
+      "feat.1.desc": "Reúna Steam, Epic, GOG, Battle.net, EA, Ubisoft e Xbox com sincronização local segura de amigos, horas e conquistas do GOG Galaxy.",
+      "feat.2.title": "Barra Lateral de Conquistas e Progresso",
+      "feat.2.desc": "Acompanhe estatísticas globais, suas 3 conquistas mais recentes no Multibrary, Steam e GOG, contadores de backlog e amigos online.",
+      "feat.3.title": "Molduras de Prestígio e Personalização Total",
+      "feat.3.desc": "Molduras evolutivas estilo Overwatch com louros e estrelas, bordas animadas, temas dinâmicos e editor de banner e GIFs em X/Y.",
+      "feat.4.title": "Rastreador de Ofertas Kinguin",
+      "feat.4.desc": "Veja os menores preços verificados em EUR, descontos reais e alertas de preço da sua lista de desejos direto da biblioteca.",
+      "feat.5.title": "Presença Social Multiplataforma",
+      "feat.5.desc": "Compartilhe seu código de amigo único, organize contatos por launcher, destaque 4 títulos e acompanhe o que todos estão jogando.",
+      "feat.6.title": "Nativo, Leve e em 7 Idiomas",
+      "feat.6.desc": "Desenvolvido em Tauri e Rust para baixo consumo no Windows, armazenamento local-first e tradução completa em 7 idiomas.",
+
       "footer.copy": "Multibrary © 2026 · Desenvolvido por ElColegaDevJr · Links da Kinguin podem incluir parcerias de afiliados sem custo adicional para os usuários."
     },
     fr: {
@@ -63,12 +192,55 @@
       "hero.subtitle": "Multibrary réunit vos bibliothèques Steam, Epic Games, GOG, Battle.net et Xbox dans un lanceur rapide et respectueux de votre vie privée, avec suivi de backlog, présence sociale en direct et tarifs EUR en temps réel sur Kinguin.",
       "hero.ctaDownload": "Télécharger pour Windows",
       "hero.ctaFeatures": "Découvrir les fonctionnalités",
-      "feature1.title": "Bibliothèque Multi-Boutiques & Backlog",
-      "feature1.desc": "Détectez automatiquement vos jeux installés sur les principaux lanceurs PC, suivez votre temps de jeu local, gérez les doublons et organisez votre progression.",
-      "feature2.title": "Offres Kinguin & Liste de Souhaits",
-      "feature2.desc": "Suivez les prix minimums en EUR en temps réel, les réductions vérifiées et vos alertes de prix pour les clés numériques PC sur Kinguin directement depuis votre bibliothèque.",
-      "feature3.title": "Activité Sociale & Statistiques",
-      "feature3.desc": "Partagez votre jeu en cours avec vos amis en temps réel, mettez en vitrine vos 4 titres favoris, débloquez des succès et analysez votre collection.",
+
+      "showcase.kicker": "Aperçu de l'Application",
+      "showcase.title": "Découvrez Multibrary en images",
+      "showcase.subtitle": "Parcourez 12 captures réelles de l'interface : bibliothèque unifiée, prestige évolutif, thèmes dynamiques et offres Kinguin.",
+      "showcase.prevAria": "Capture précédente",
+      "showcase.nextAria": "Capture suivante",
+      "showcase.zoomHint": "Cliquer pour agrandir",
+      "showcase.closeAria": "Fermer l'aperçu",
+
+      "screen.1.title": "Bibliothèque Unifiée et Panneau de Succès",
+      "screen.1.desc": "Tous vos jeux Steam, Epic, GOG, EA et Ubisoft au même endroit avec vos succès et votre progression en direct.",
+      "screen.2.title": "Profil et Prestige Évolutif",
+      "screen.2.desc": "Vitrine de vos jeux favoris, badges, statistiques globales et cadre de niveau évolutif à lauriers et étoiles façon Overwatch.",
+      "screen.3.title": "Suivi des Offres Kinguin",
+      "screen.3.desc": "Explorez des milliers d'offres vérifiées, triez par remise et enregistrez vos favoris dans votre liste de souhaits.",
+      "screen.4.title": "Réseau Social et Code Ami",
+      "screen.4.desc": "Partagez votre code unique, classez vos contacts par lanceur et voyez qui est connecté sur chaque plateforme.",
+      "screen.5.title": "Multilinguisme Natif en 7 Langues",
+      "screen.5.desc": "Interface traduite instantanément en 7 langues pour une expérience fluide partout dans le monde.",
+      "screen.6.title": "Collection de Cadres d'Avatar",
+      "screen.6.desc": "Débloquez et équipez des dizaines de cadres animés et thématiques en montant de niveau ou en relevant des défis.",
+      "screen.7.title": "Statistiques Détaillées de Collection",
+      "screen.7.desc": "Analysez vos heures de jeu, la répartition par boutique, le taux de succès et l'évolution de votre bibliothèque.",
+      "screen.8.title": "Éditeur de Bannière Personnalisée (X / Y & GIF)",
+      "screen.8.desc": "Importez vos propres images ou GIFs animés et ajustez précisément leur cadrage sur les axes X et Y.",
+      "screen.9.title": "Cadres de Contour pour Bannière",
+      "screen.9.desc": "Associez vos arrière-plans à des bordures et structures exclusives alignées avec votre avatar.",
+      "screen.10.title": "Recherche Instantanée de Bons Plans",
+      "screen.10.desc": "Trouvez des remises records comme Cyberpunk 2077 à -75 % directement depuis le catalogue intégré.",
+      "screen.11.title": "Thèmes Dynamiques : Pétale Doux",
+      "screen.11.desc": "Transformez toute la palette du lanceur en temps réel avec des styles clairs et apaisants.",
+      "screen.12.title": "Thèmes Dynamiques : Sakura Velours",
+      "screen.12.desc": "Personnalisez l'ambiance avec des finitions sombres élégantes et des accents lumineux contrastés.",
+
+      "feat.heading": "Tout ce qu'intègre Multibrary",
+      "feat.subtitle": "Conçu pour réunir vos boutiques PC, préserver votre vie privée et sublimer votre collection.",
+      "feat.1.title": "Bibliothèque Unifiée + Sync Locale GOG",
+      "feat.1.desc": "Regroupez Steam, Epic, GOG, Battle.net, EA, Ubisoft et Xbox avec synchronisation locale sécurisée des amis, heures et succès GOG Galaxy.",
+      "feat.2.title": "Panneau Latéral Succès & Progression",
+      "feat.2.desc": "Suivez vos statistiques globales, vos 3 derniers succès (Multibrary, Steam et GOG), votre backlog et vos amis en ligne en direct.",
+      "feat.3.title": "Cadres Prestige & Personnalisation Totale",
+      "feat.3.desc": "Cadres de niveau évolutifs à lauriers et étoiles, bordures animées, thèmes dynamiques et édition de bannières/GIFs en X/Y.",
+      "feat.4.title": "Suivi des Offres Kinguin",
+      "feat.4.desc": "Consultez les meilleurs prix EUR vérifiés, les vraies réductions et les alertes de liste de souhaits depuis votre bibliothèque.",
+      "feat.5.title": "Présence Sociale Multi-Plateformes",
+      "feat.5.desc": "Partagez votre code ami unique, organisez vos contacts par lanceur, mettez en avant 4 jeux et suivez les parties en direct.",
+      "feat.6.title": "Natif, Léger et en 7 Langues",
+      "feat.6.desc": "Propulsé par Tauri et Rust pour une empreinte mémoire minimale sous Windows, stockage local-first et traduction complète en 7 langues.",
+
       "footer.copy": "Multibrary © 2026 · Créé par ElColegaDevJr · Les liens Kinguin peuvent inclure des partenariats d'affiliation sans frais supplémentaires pour vous."
     },
     de: {
@@ -80,12 +252,55 @@
       "hero.subtitle": "Multibrary vereint deine Bibliotheken von Steam, Epic Games, GOG, Battle.net und Xbox in einem schnellen, datenschutzfreundlichen Desktop-Launcher mit Backlog-Tracking, Live-Freundesstatus und aktuellen EUR-Preisen auf Kinguin.",
       "hero.ctaDownload": "Für Windows herunterladen",
       "hero.ctaFeatures": "Funktionen entdecken",
-      "feature1.title": "Multi-Store-Bibliothek & Backlog",
-      "feature1.desc": "Erkenne installierte Spiele über alle wichtigen PC-Launcher hinweg automatisch, erfasse lokale Spielzeiten, verwalte Duplikate und organisiere deinen Spielfortschritt.",
-      "feature2.title": "Kinguin-Angebote & Wunschliste",
-      "feature2.desc": "Verfolge aktuelle EUR-Mindestpreise, geprüfte Rabatte und Preisalarme für digitale PC-Keys auf Kinguin direkt aus deiner Desktop-Bibliothek.",
-      "feature3.title": "Live-Social & Sammlungsstatistik",
-      "feature3.desc": "Teile deine aktuelle Spielaktivität in Echtzeit mit Freunden, präsentiere deine Top-4-Titel, schalte Erfolge frei und analysiere deine Bibliotheksstatistiken.",
+
+      "showcase.kicker": "App-Vorschau",
+      "showcase.title": "Entdecke Multibrary im Detail",
+      "showcase.subtitle": "Sieh dir 12 echte Screenshots der Oberfläche an: vereinte Bibliothek, Prestige-Ränge, dynamische Themes und Kinguin-Angebote.",
+      "showcase.prevAria": "Vorheriger Screenshot",
+      "showcase.nextAria": "Nächster Screenshot",
+      "showcase.zoomHint": "Zum Vergrößern klicken",
+      "showcase.closeAria": "Großansicht schließen",
+
+      "screen.1.title": "Vereinte Bibliothek & Erfolge-Seitenleiste",
+      "screen.1.desc": "Alle deine Spiele von Steam, Epic, GOG, EA und Ubisoft vereint neben deinen Live-Erfolgen und deinem Fortschritt.",
+      "screen.2.title": "Profil & Progressives Prestige-System",
+      "screen.2.desc": "Präsentiere Lieblingsspiele, Abzeichen, Gesamtstatistiken und Levelrahmen mit Lorbeeren und Sternen im Overwatch-Stil.",
+      "screen.3.title": "Kinguin-Angebots-Tracker",
+      "screen.3.desc": "Durchsuche tausende geprüfte Deals, filtere nach höchstem Rabatt und speichere Favoriten auf deiner Wunschliste.",
+      "screen.4.title": "Soziales Netzwerk & Freundescode",
+      "screen.4.desc": "Teile deinen einzigartigen Code, sortiere Kontakte nach Launcher und sieh, wer auf welcher Plattform online ist.",
+      "screen.5.title": "Native Mehrsprachigkeit (7 Sprachen)",
+      "screen.5.desc": "Sofort in 7 Sprachen übersetzte Oberfläche für ein grenzenloses PC-Gaming-Erlebnis.",
+      "screen.6.title": "Avatar-Rahmen-Sammlung",
+      "screen.6.desc": "Schalte dutzende animierte und thematische Rahmen durch Stufenaufstiege und Meilensteine frei.",
+      "screen.7.title": "Detaillierte Sammlungsstatistiken",
+      "screen.7.desc": "Analysiere Spielstunden, Shop-Verteilung, Erfolgsquote und Entwicklung deiner gesamten Bibliothek.",
+      "screen.8.title": "Banner-Editor (X / Y & animierte GIFs)",
+      "screen.8.desc": "Lade eigene Bilder oder animierte GIFs hoch und richte sie präzise auf der X- und Y-Achse aus.",
+      "screen.9.title": "Exklusive Banner-Konturrahmen",
+      "screen.9.desc": "Kombiniere eigene Hintergründe mit exklusiven Rahmen, die exakt auf deinen Avatar abgestimmt sind.",
+      "screen.10.title": "Sofortige Angebots-Suche",
+      "screen.10.desc": "Finde historische Rabatte wie Cyberpunk 2077 mit -75 % direkt im integrierten Deal-Katalog.",
+      "screen.11.title": "Dynamische Themes: Sanfte Blüte",
+      "screen.11.desc": "Passe die komplette Farbpalette des Launchers in Echtzeit mit hellen, sanften Tönen an.",
+      "screen.12.title": "Dynamische Themes: Samt-Sakura",
+      "screen.12.desc": "Gestalte deinen Launcher mit edlen dunklen Oberflächen und kontrastreichen Leuchtakzenten.",
+
+      "feat.heading": "Alles, was in Multibrary steckt",
+      "feat.subtitle": "Entwickelt, um PC-Stores zu vereinen, deine Privatsphäre zu schützen und deine Sammlung perfekt zu präsentieren.",
+      "feat.1.title": "Vereinte Bibliothek + GOG Local Sync",
+      "feat.1.desc": "Verwalte Steam, Epic, GOG, Battle.net, EA, Ubisoft und Xbox gemeinsam – inklusive sicherem lokalem GOG-Galaxy-Sync für Freunde, Stunden & Erfolge.",
+      "feat.2.title": "Live-Seitenleiste für Erfolge & Fortschritt",
+      "feat.2.desc": "Behalte Gesamtstatistiken, deine 3 neuesten Erfolge (Multibrary, Steam & GOG), Backlog-Status und Online-Freunde stets im Blick.",
+      "feat.3.title": "Prestige-Rahmen & volle Personalisierung",
+      "feat.3.desc": "Wachsende Levelrahmen im Overwatch-Stil mit Lorbeeren & Sternen, animierte Avatar-Ränder, dynamische Themes und X/Y-Banner- & GIF-Editor.",
+      "feat.4.title": "Kinguin-Angebots-Tracker",
+      "feat.4.desc": "Entdecke geprüfte EUR-Bestpreise, echte Rabatte und Wunschlisten-Preisverfolgung direkt in deiner Desktop-Bibliothek.",
+      "feat.5.title": "Plattformübergreifende Präsenz",
+      "feat.5.desc": "Teile deinen Freundescode, sortiere Kontakte nach Launcher, zeige deine Top-4-Spiele im Schaukasten und verfolge Live-Aktivitäten.",
+      "feat.6.title": "Nativ, Leichtgewichtig & in 7 Sprachen",
+      "feat.6.desc": "Mit Tauri und Rust für minimalen RAM-Bedarf unter Windows gebaut, Local-First-Daten und vollständige Unterstützung für 7 Sprachen.",
+
       "footer.copy": "Multibrary © 2026 · Entwickelt von ElColegaDevJr · Kinguin-Links können Affiliate-Partnerschaften ohne Mehrkosten für dich enthalten."
     },
     it: {
@@ -97,12 +312,55 @@
       "hero.subtitle": "Multibrary unifica le tue librerie Steam, Epic Games, GOG, Battle.net e Xbox in un launcher veloce e attento alla privacy, con gestione del backlog, presenza social dal vivo e prezzi in EUR aggiornati su Kinguin.",
       "hero.ctaDownload": "Scarica per Windows",
       "hero.ctaFeatures": "Esplora le funzioni",
-      "feature1.title": "Libreria Multi-Store e Backlog",
-      "feature1.desc": "Rileva automaticamente i giochi installati sui principali launcher PC, monitora le ore di gioco locali, gestisci i duplicati e organizza lo stato del backlog.",
-      "feature2.title": "Offerte Kinguin e Lista Desideri",
-      "feature2.desc": "Monitora prezzi minimi in EUR in tempo reale, sconti verificati e avvisi di prezzo per chiavi digitali PC su Kinguin direttamente dalla tua libreria.",
-      "feature3.title": "Social Live e Statistiche",
-      "feature3.desc": "Condividi in tempo reale a cosa stai giocando con gli amici, metti in bacheca i tuoi 4 titoli preferiti, sblocca traguardi e analizza la tua collezione.",
+
+      "showcase.kicker": "Anteprima dell'App",
+      "showcase.title": "Esplora Multibrary da vicino",
+      "showcase.subtitle": "Sfoglia 12 schermate reali dell'interfaccia: libreria unificata, prestigio evolutivo, temi dinamici e offerte Kinguin.",
+      "showcase.prevAria": "Schermata precedente",
+      "showcase.nextAria": "Schermata successiva",
+      "showcase.zoomHint": "Clicca per ingrandire",
+      "showcase.closeAria": "Chiudi anteprima",
+
+      "screen.1.title": "Libreria Unificata e Pannello Obiettivi",
+      "screen.1.desc": "Tutti i tuoi giochi Steam, Epic, GOG, EA e Ubisoft in un unico posto insieme a obiettivi e progressi in tempo reale.",
+      "screen.2.title": "Profilo e Prestigio Evolutivo",
+      "screen.2.desc": "Vetrina dei titoli in evidenza, stemmi, statistiche globali e cornice di livello con allori e stelle in stile Overwatch.",
+      "screen.3.title": "Tracker Offerte Kinguin",
+      "screen.3.desc": "Esplora migliaia di offerte verificate, ordina per sconto maggiore e salva i preferiti nella lista dei desideri.",
+      "screen.4.title": "Rete Social e Codice Amico",
+      "screen.4.desc": "Condividi il tuo codice univoco, organizza i contatti per launcher e scopri chi è online su ogni piattaforma.",
+      "screen.5.title": "Multilinguismo Nativo in 7 Lingue",
+      "screen.5.desc": "Interfaccia tradotta all'istante in 7 lingue per un'esperienza globale senza barriere.",
+      "screen.6.title": "Collezione di Cornici Avatar",
+      "screen.6.desc": "Sblocca ed equipaggia decine di cornici animate e tematiche salendo di livello o completando traguardi.",
+      "screen.7.title": "Statistiche Dettagliate della Collezione",
+      "screen.7.desc": "Analizza ore di gioco, distribuzione per store, percentuale di obiettivi e crescita della libreria.",
+      "screen.8.title": "Editor Banner Personalizzato (X / Y e GIF)",
+      "screen.8.desc": "Carica immagini personalizzate o GIF animate e regola con precisione l'inquadratura sugli assi X e Y.",
+      "screen.9.title": "Cornici Perimetrali per Banner",
+      "screen.9.desc": "Abbina i tuoi sfondi a bordi e strutture esclusive sincronizzate perfettamente con l'avatar.",
+      "screen.10.title": "Motore di Ricerca Offerte Istantaneo",
+      "screen.10.desc": "Scopri sconti storici come Cyberpunk 2077 al -75 % direttamente dal catalogo integrato.",
+      "screen.11.title": "Temi Dinamici: Petalo Morbido",
+      "screen.11.desc": "Trasforma l'intera palette del launcher in tempo reale con stili chiari, puliti e rilassanti.",
+      "screen.12.title": "Temi Dinamici: Sakura Velluto",
+      "screen.12.desc": "Personalizza l'ambiente con finiture scure eleganti e accenti luminosi ad alto contrasto.",
+
+      "feat.heading": "Tutto ciò che offre Multibrary",
+      "feat.subtitle": "Progettato per unire i tuoi store PC, proteggere la privacy e valorizzare la tua collezione.",
+      "feat.1.title": "Libreria Unificata + GOG Local Sync",
+      "feat.1.desc": "Gestisci Steam, Epic, GOG, Battle.net, EA, Ubisoft e Xbox insieme con sincronizzazione locale sicura di amici, ore e obiettivi GOG Galaxy.",
+      "feat.2.title": "Barra Laterale Obiettivi e Progressi Live",
+      "feat.2.desc": "Controlla statistiche globali, gli ultimi 3 obiettivi sbloccati (Multibrary, Steam e GOG), backlog e amici online in un colpo d'occhio.",
+      "feat.3.title": "Cornici Prestigio e Personalizzazione Totale",
+      "feat.3.desc": "Cornici di livello progressive stile Overwatch con allori e stelle, bordi animati, temi dinamici ed editor banner/GIF su X e Y.",
+      "feat.4.title": "Tracker Offerte Kinguin",
+      "feat.4.desc": "Consulta i prezzi minimi in EUR verificati, gli sconti reali e il monitoraggio della lista desideri direttamente dalla libreria.",
+      "feat.5.title": "Presenza Social Multipiattaforma",
+      "feat.5.desc": "Condividi il codice amico, organizza i contatti per launcher, metti in mostra 4 giochi in bacheca e segui le partite dal vivo.",
+      "feat.6.title": "Nativo, Leggero e in 7 Lingue",
+      "feat.6.desc": "Realizzato con Tauri e Rust per un consumo minimo su Windows, archiviazione local-first e supporto completo in 7 lingue.",
+
       "footer.copy": "Multibrary © 2026 · Creato da ElColegaDevJr · I link verso Kinguin possono includere affiliazioni senza costi aggiuntivi per l'utente."
     },
     ja: {
@@ -114,12 +372,55 @@
       "hero.subtitle": "MultibraryはSteam、Epic Games、GOG、Battle.net、Xboxのライブラリを高速でプライバシー重視のデスクトップランチャーに統合し、積みゲー管理・フレンドのリアルタイム状況・Kinguinの最新ユーロ価格を提供します。",
       "hero.ctaDownload": "Windows版をダウンロード",
       "hero.ctaFeatures": "機能を見る",
-      "feature1.title": "マルチストア統合＆積みゲー管理",
-      "feature1.desc": "主要PCランチャーのインストール済みゲームを自動検出し、ローカルのプレイ時間記録、重複タイトル管理、プレイ状況を整理できます。",
-      "feature2.title": "Kinguinセール＆ウィッシュリスト",
-      "feature2.desc": "KinguinのPCデジタルキー最安価格（EUR）、割引率、ウィッシュリストの価格アラートをデスクトップライブラリから直接チェックできます。",
-      "feature3.title": "ライブソーシャル＆統計分析",
-      "feature3.desc": "フレンドとプレイ中のゲームをリアルタイム共有し、お気に入り4作品をショーケース表示して、実績解除やライブラリ統計を楽しめます。",
+
+      "showcase.kicker": "アプリプレビュー",
+      "showcase.title": "Multibraryの画面をチェック",
+      "showcase.subtitle": "統合ライブラリ、進化するプレステージ枠、ダイナミックテーマ、Kinguinセールなど12枚の実機スクリーンショットをご覧いただけます。",
+      "showcase.prevAria": "前のスクリーンショット",
+      "showcase.nextAria": "次のスクリーンショット",
+      "showcase.zoomHint": "クリックして拡大",
+      "showcase.closeAria": "拡大表示を閉じる",
+
+      "screen.1.title": "統合ライブラリ＆実績サイドバー",
+      "screen.1.desc": "Steam・Epic・GOG・EA・Ubisoftのゲームとリアルタイムの実績・進捗状況をひと目で管理できます。",
+      "screen.2.title": "プロフィール＆進化型プレステージ枠",
+      "screen.2.desc": "お気に入り作品ショーケース、バッジ、総合統計に加え、月桂樹と星が成長するOverwatch風レベル枠を搭載。",
+      "screen.3.title": "Kinguinセールトラッカー",
+      "screen.3.desc": "数千件の検証済みセールを閲覧し、割引率順で並び替えたりウィッシュリストへ保存したりできます。",
+      "screen.4.title": "ソーシャル＆フレンドコード",
+      "screen.4.desc": "専用フレンドコードを共有し、ランチャー別にフレンドを整理して各プラットフォームのオンライン状況を確認できます。",
+      "screen.5.title": "7言語ネイティブ対応",
+      "screen.5.desc": "7つの言語へ瞬時に切り替え可能。国や地域を問わず快適なPCゲーム環境を実現します。",
+      "screen.6.title": "アバターフレーム・コレクション",
+      "screen.6.desc": "レベルアップや実績達成で、数十種類のアニメーション枠・テーマ枠をアンロックして装備できます。",
+      "screen.7.title": "詳細なコレクション統計",
+      "screen.7.desc": "総プレイ時間、ストア別の内訳、実績達成率、ライブラリの推移をグラフで分析できます。",
+      "screen.8.title": "カスタムバナー編集 (X / Y・GIF対応)",
+      "screen.8.desc": "お好みの画像やアニメーションGIFをアップロードし、X軸・Y軸の位置を細かく調整できます。",
+      "screen.9.title": "バナー外周フレーム",
+      "screen.9.desc": "カスタム背景とアバターにシームレスに連動する限定アニメーション枠を組み合わせられます。",
+      "screen.10.title": "高速セール検索",
+      "screen.10.desc": "内蔵カタログから『サイバーパンク2077』75%OFFなどの大幅割引をすぐに見つけられます。",
+      "screen.11.title": "ダイナミックテーマ：ソフトペタル",
+      "screen.11.desc": "明るく柔らかなライトテーマへランチャー全体の配色をリアルタイムで切り替えます。",
+      "screen.12.title": "ダイナミックテーマ：ベルベット桜",
+      "screen.12.desc": "上品なダーク仕上げとコントラストの効いたアクセントカラーで空間を彩ります。",
+
+      "feat.heading": "Multibraryに搭載された主な機能",
+      "feat.subtitle": "複数ストアの統合、ローカル重視のプライバシー、そしてコレクション体験を高めるために設計されました。",
+      "feat.1.title": "統合ライブラリ + GOGローカル同期",
+      "feat.1.desc": "Steam・Epic・GOG・Battle.net・EA・Ubisoft・Xboxを一元管理。ローカルGOG Galaxy DBからフレンド・プレイ時間・実績も安全に同期。",
+      "feat.2.title": "実績＆進捗ライブサイドバー",
+      "feat.2.desc": "総合統計、Multibrary・Steam・GOGの最新解除実績3件、積みゲー進捗、オンラインフレンドを常に表示します。",
+      "feat.3.title": "プレステージ枠＆自在なカスタマイズ",
+      "feat.3.desc": "月桂樹と星が増えるレベル枠、アニメーションアバター枠、動的テーマ、X/Y調整対応のバナー・GIF編集を備えています。",
+      "feat.4.title": "Kinguinセールトラッカー",
+      "feat.4.desc": "検証済みのEUR最安価格、実際の割引率、ウィッシュリストの価格追跡をライブラリから直接確認できます。",
+      "feat.5.title": "マルチプラットフォーム・ソーシャル",
+      "feat.5.desc": "専用フレンドコードでつながり、ランチャーごとに整理。お気に入り4作品の展示やリアルタイムプレイ状況共有が可能です。",
+      "feat.6.title": "ネイティブ軽量設計・7言語対応",
+      "feat.6.desc": "TauriとRustによる省メモリ動作、ローカルファースト設計、そして7言語の完全ローカライズに対応しています。",
+
       "footer.copy": "Multibrary © 2026 · Developed by ElColegaDevJr · Kinguinのリンクにはユーザー負担なしのアフィリエイトが含まれる場合があります。"
     }
   };
@@ -169,6 +470,30 @@
       }
     }
 
+    var altNodes = document.querySelectorAll("[data-i18n-alt]");
+    for (var j = 0; j < altNodes.length; j++) {
+      var img = altNodes[j];
+      var altKey = img.getAttribute("data-i18n-alt");
+      if (altKey && dict[altKey]) {
+        img.setAttribute("alt", dict[altKey]);
+      }
+    }
+
+    var ariaMap = [
+      ["showcase-prev", "showcase.prevAria"],
+      ["showcase-next", "showcase.nextAria"],
+      ["lightbox-prev", "showcase.prevAria"],
+      ["lightbox-next", "showcase.nextAria"],
+      ["lightbox-close", "showcase.closeAria"]
+    ];
+    for (var a = 0; a < ariaMap.length; a++) {
+      var btn = document.getElementById(ariaMap[a][0]);
+      var ariaKey = ariaMap[a][1];
+      if (btn && dict[ariaKey]) {
+        btn.setAttribute("aria-label", dict[ariaKey]);
+      }
+    }
+
     var selector = document.getElementById("lang-select");
     if (selector) {
       selector.value = active;
@@ -180,6 +505,201 @@
         localStorage.setItem(STORAGE_KEY, active);
       } catch (_) {}
     }
+  }
+
+  function initShowcase() {
+    var stage = document.getElementById("showcase-stage");
+    if (!stage) return;
+
+    var slides = stage.querySelectorAll(".showcase-slide");
+    var thumbsContainer = document.getElementById("showcase-thumbs");
+    var thumbs = thumbsContainer
+      ? thumbsContainer.querySelectorAll(".showcase-thumb")
+      : [];
+    var total = slides.length;
+    if (!total) return;
+
+    var prevBtn = document.getElementById("showcase-prev");
+    var nextBtn = document.getElementById("showcase-next");
+    var capTitle = document.getElementById("showcase-caption-title");
+    var capDesc = document.getElementById("showcase-caption-desc");
+    var counterEl = document.getElementById("showcase-counter");
+
+    var lightbox = document.getElementById("showcase-lightbox");
+    var lbImg = document.getElementById("lightbox-img");
+    var lbTitle = document.getElementById("lightbox-title");
+    var lbDesc = document.getElementById("lightbox-desc");
+    var lbCounter = document.getElementById("lightbox-counter");
+    var lbPrev = document.getElementById("lightbox-prev");
+    var lbNext = document.getElementById("lightbox-next");
+    var lbClose = document.getElementById("lightbox-close");
+
+    var activeIndex = 0;
+
+    function getActiveDict() {
+      var currentLang = document.documentElement.lang || "en";
+      return TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+    }
+
+    function syncCaptions() {
+      var num = activeIndex + 1;
+      var titleKey = "screen." + num + ".title";
+      var descKey = "screen." + num + ".desc";
+      var dict = getActiveDict();
+      var counterText = num + " / " + total;
+
+      if (capTitle) {
+        capTitle.setAttribute("data-i18n", titleKey);
+        capTitle.textContent = dict[titleKey] || "";
+      }
+      if (capDesc) {
+        capDesc.setAttribute("data-i18n", descKey);
+        capDesc.textContent = dict[descKey] || "";
+      }
+      if (counterEl) counterEl.textContent = counterText;
+
+      if (lbTitle) {
+        lbTitle.setAttribute("data-i18n", titleKey);
+        lbTitle.textContent = dict[titleKey] || "";
+      }
+      if (lbDesc) {
+        lbDesc.setAttribute("data-i18n", descKey);
+        lbDesc.textContent = dict[descKey] || "";
+      }
+      if (lbCounter) lbCounter.textContent = counterText;
+      if (lbImg) {
+        lbImg.setAttribute("src", "assets/screens/" + num + ".jpg");
+        lbImg.setAttribute("alt", dict[titleKey] || "");
+      }
+    }
+
+    function setActiveSlide(nextIndex) {
+      activeIndex = ((nextIndex % total) + total) % total;
+      var prevIndex = (activeIndex - 1 + total) % total;
+      var nextIdx = (activeIndex + 1) % total;
+
+      for (var i = 0; i < total; i++) {
+        var slide = slides[i];
+        slide.classList.remove("is-active", "is-prev", "is-next");
+        if (i === activeIndex) {
+          slide.classList.add("is-active");
+          slide.setAttribute("tabindex", "0");
+          var img = slide.querySelector("img");
+          if (img && img.hasAttribute("loading")) {
+            img.removeAttribute("loading");
+          }
+        } else if (i === prevIndex) {
+          slide.classList.add("is-prev");
+          slide.setAttribute("tabindex", "0");
+        } else if (i === nextIdx) {
+          slide.classList.add("is-next");
+          slide.setAttribute("tabindex", "0");
+        } else {
+          slide.setAttribute("tabindex", "-1");
+        }
+      }
+
+      for (var t = 0; t < thumbs.length; t++) {
+        var isSel = t === activeIndex;
+        thumbs[t].classList.toggle("is-active", isSel);
+        thumbs[t].setAttribute("aria-selected", isSel ? "true" : "false");
+      }
+
+      syncCaptions();
+    }
+
+    function openLightbox() {
+      if (!lightbox) return;
+      syncCaptions();
+      lightbox.classList.add("is-open");
+      lightbox.setAttribute("aria-hidden", "false");
+      if (document.body) document.body.classList.add("lightbox-open");
+      if (lbClose) lbClose.focus();
+    }
+
+    function closeLightbox() {
+      if (!lightbox) return;
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+      if (document.body) document.body.classList.remove("lightbox-open");
+    }
+
+    for (var s = 0; s < total; s++) {
+      (function (idx) {
+        var el = slides[idx];
+        el.addEventListener("click", function () {
+          if (idx === activeIndex) {
+            openLightbox();
+          } else {
+            setActiveSlide(idx);
+          }
+        });
+        el.addEventListener("keydown", function (ev) {
+          if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            if (idx === activeIndex) {
+              openLightbox();
+            } else {
+              setActiveSlide(idx);
+            }
+          }
+        });
+      })(s);
+    }
+
+    for (var k = 0; k < thumbs.length; k++) {
+      (function (idx) {
+        thumbs[idx].addEventListener("click", function () {
+          setActiveSlide(idx);
+        });
+      })(k);
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        setActiveSlide(activeIndex - 1);
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        setActiveSlide(activeIndex + 1);
+      });
+    }
+    if (lbPrev) {
+      lbPrev.addEventListener("click", function () {
+        setActiveSlide(activeIndex - 1);
+      });
+    }
+    if (lbNext) {
+      lbNext.addEventListener("click", function () {
+        setActiveSlide(activeIndex + 1);
+      });
+    }
+    if (lbClose) {
+      lbClose.addEventListener("click", closeLightbox);
+    }
+    if (lightbox) {
+      lightbox.addEventListener("click", function (ev) {
+        if (ev.target === lightbox) closeLightbox();
+      });
+    }
+
+    document.addEventListener("keydown", function (ev) {
+      var lbOpen = lightbox && lightbox.classList.contains("is-open");
+      if (lbOpen && ev.key === "Escape") {
+        closeLightbox();
+        return;
+      }
+      if (lbOpen && ev.key === "ArrowLeft") {
+        ev.preventDefault();
+        setActiveSlide(activeIndex - 1);
+      } else if (lbOpen && ev.key === "ArrowRight") {
+        ev.preventDefault();
+        setActiveSlide(activeIndex + 1);
+      }
+    });
+
+    setActiveSlide(0);
   }
 
   // Synchronous pre-paint anti-FOUC setup before <body> is parsed
@@ -202,6 +722,7 @@
   };
 
   function hydrateDom() {
+    initShowcase();
     applyTranslations(initialLang, false);
     var selectEl = document.getElementById("lang-select");
     if (selectEl) {

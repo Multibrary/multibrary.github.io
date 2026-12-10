@@ -57,21 +57,226 @@
         </div>
       </section>
 
-      <section id="features" class="grid">
-        <article class="card">
-          <h3 data-i18n="feature1.title">Multi-Store Library &amp; Backlog</h3>
-          <p data-i18n="feature1.desc">Automatically detect installed games across major PC launchers, track local playtime, manage duplicates, and organize your backlog status.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="feature2.title">Kinguin Deals &amp; Wishlist Tracker</h3>
-          <p data-i18n="feature2.desc">Track real-time EUR prices, verified discounts, and wishlist alerts for PC digital keys on Kinguin directly from your desktop library.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="feature3.title">Live Social &amp; Collection Stats</h3>
-          <p data-i18n="feature3.desc">Share real-time game activity with friends, showcase your top 4 titles, unlock collector milestones, and analyze your library statistics.</p>
-        </article>
+      <section id="showcase" class="showcase-section" aria-label="Multibrary Showcase">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="showcase.kicker">App Preview</span>
+          <h2 data-i18n="showcase.title">Explore Multibrary Up Close</h2>
+          <p data-i18n="showcase.subtitle">Browse 12 real interface screenshots: unified library, progressive prestige, dynamic themes, and Kinguin deals.</p>
+        </div>
+
+        <div class="showcase-shell">
+          <div class="showcase-stage-wrap">
+            <button
+              type="button"
+              id="showcase-prev"
+              class="showcase-nav showcase-nav-prev"
+              aria-label="Previous screenshot"
+            >&#8249;</button>
+
+            <div id="showcase-stage" class="showcase-stage">
+              <figure class="showcase-slide is-active" data-index="0" tabindex="0">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/1.jpg" alt="Unified Library & Achievements Panel" data-i18n-alt="screen.1.title" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide is-next" data-index="1">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/2.jpg" alt="Profile & Progressive Prestige" data-i18n-alt="screen.2.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="2">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/3.jpg" alt="Kinguin Deals Tracker" data-i18n-alt="screen.3.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="3">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/4.jpg" alt="Social Network & Friend Code" data-i18n-alt="screen.4.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="4">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/5.jpg" alt="Native 7-Language Interface" data-i18n-alt="screen.5.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="5">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/6.jpg" alt="Avatar Frames Collection" data-i18n-alt="screen.6.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="6">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/7.jpg" alt="Detailed Collection Statistics" data-i18n-alt="screen.7.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="7">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/8.jpg" alt="Custom Banner Editor (X / Y & GIFs)" data-i18n-alt="screen.8.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="8">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/9.jpg" alt="Banner Perimeter Frames" data-i18n-alt="screen.9.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="9">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/10.jpg" alt="Instant Deal Finder" data-i18n-alt="screen.10.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide" data-index="10">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/11.jpg" alt="Dynamic Themes: Soft Petal" data-i18n-alt="screen.11.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+              <figure class="showcase-slide is-prev" data-index="11">
+                <div class="showcase-frame">
+                  <img class="showcase-img" src="assets/screens/12.jpg" alt="Dynamic Themes: Velvet Sakura" data-i18n-alt="screen.12.title" loading="lazy" decoding="async" />
+                  <span class="showcase-zoom-chip" data-i18n="showcase.zoomHint">Click to expand</span>
+                </div>
+              </figure>
+            </div>
+
+            <button
+              type="button"
+              id="showcase-next"
+              class="showcase-nav showcase-nav-next"
+              aria-label="Next screenshot"
+            >&#8250;</button>
+          </div>
+
+          <div class="showcase-caption-bar">
+            <div class="showcase-caption-copy">
+              <h3 id="showcase-caption-title" data-i18n="screen.1.title">Unified Library &amp; Achievements Panel</h3>
+              <p id="showcase-caption-desc" data-i18n="screen.1.desc">All your Steam, Epic, GOG, EA, and Ubisoft games in one place alongside your live achievements and progress.</p>
+            </div>
+            <span id="showcase-counter" class="showcase-counter">1 / 12</span>
+          </div>
+
+          <div id="showcase-thumbs" class="showcase-thumbs" role="tablist" aria-label="Screenshots">
+            <button type="button" class="showcase-thumb is-active" data-index="0" aria-label="1">
+              <img src="assets/screens/1.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">01</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="1" aria-label="2">
+              <img src="assets/screens/2.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">02</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="2" aria-label="3">
+              <img src="assets/screens/3.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">03</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="3" aria-label="4">
+              <img src="assets/screens/4.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">04</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="4" aria-label="5">
+              <img src="assets/screens/5.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">05</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="5" aria-label="6">
+              <img src="assets/screens/6.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">06</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="6" aria-label="7">
+              <img src="assets/screens/7.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">07</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="7" aria-label="8">
+              <img src="assets/screens/8.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">08</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="8" aria-label="9">
+              <img src="assets/screens/9.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">09</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="9" aria-label="10">
+              <img src="assets/screens/10.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">10</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="10" aria-label="11">
+              <img src="assets/screens/11.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">11</span>
+            </button>
+            <button type="button" class="showcase-thumb" data-index="11" aria-label="12">
+              <img src="assets/screens/12.jpg" alt="" loading="lazy" decoding="async" />
+              <span class="showcase-thumb-num">12</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features-section">
+        <div class="section-header">
+          <h2 data-i18n="feat.heading">Everything Built Into Multibrary</h2>
+          <p data-i18n="feat.subtitle">Designed to unify your PC stores, protect your privacy, and elevate your game collection.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎮</div>
+            <h3 data-i18n="feat.1.title">Unified Library + GOG Local Sync</h3>
+            <p data-i18n="feat.1.desc">Organize Steam, Epic, GOG, Battle.net, EA, Ubisoft, and Xbox titles together with safe local GOG Galaxy sync for friends, hours, and achievements.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🏆</div>
+            <h3 data-i18n="feat.2.title">Live Achievements &amp; Progress Sidebar</h3>
+            <p data-i18n="feat.2.desc">Track global stats, your latest 3 unlocked trophies across Multibrary, Steam, and GOG, backlog counters, and live friends at a glance.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">✨</div>
+            <h3 data-i18n="feat.3.title">Prestige Frames &amp; Full Customization</h3>
+            <p data-i18n="feat.3.desc">Progressive Overwatch-inspired level frames with laurels and stars, animated avatar borders, dynamic visual themes, and X/Y banner &amp; GIF editing.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🏷️</div>
+            <h3 data-i18n="feat.4.title">Kinguin Deals Tracker</h3>
+            <p data-i18n="feat.4.desc">Browse verified lowest EUR prices, real discount percentages, and wishlist price tracking for PC digital keys directly from your library.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">👥</div>
+            <h3 data-i18n="feat.5.title">Cross-Platform Social Presence</h3>
+            <p data-i18n="feat.5.desc">Share your unique friend code, organize contacts by launcher, showcase your top 4 games, and see who is online or playing in real time.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3 data-i18n="feat.6.title">Native, Lightweight &amp; 7 Languages</h3>
+            <p data-i18n="feat.6.desc">Powered by Tauri and Rust for minimal memory footprint on Windows, local-first storage, and instant support in 7 languages.</p>
+          </article>
+        </div>
       </section>
     </main>
+  </div>
+
+  <div id="showcase-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">&#10005;</button>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="assets/screens/1.jpg" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <div class="lightbox-meta">
+          <h3 id="lightbox-title" data-i18n="screen.1.title">Unified Library &amp; Achievements Panel</h3>
+          <p id="lightbox-desc" data-i18n="screen.1.desc">All your Steam, Epic, GOG, EA, and Ubisoft games in one place alongside your live achievements and progress.</p>
+        </div>
+        <div class="lightbox-controls">
+          <span id="lightbox-counter" class="showcase-counter">1 / 12</span>
+          <button type="button" id="lightbox-prev" class="lightbox-nav" aria-label="Previous screenshot">&#8249;</button>
+          <button type="button" id="lightbox-next" class="lightbox-nav" aria-label="Next screenshot">&#8250;</button>
+        </div>
+      </div>
+    </div>
   </div>
 
   <footer>
