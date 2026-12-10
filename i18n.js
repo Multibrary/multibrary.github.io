@@ -13,6 +13,15 @@
       "hero.ctaDownload": "Download for Windows",
       "hero.ctaFeatures": "Explore Features",
 
+      "trust.virustotal": "0/72 detections — VirusTotal",
+      "trust.sha_label": "SHA-256:",
+      "trust.copy": "Copy",
+      "trust.copied": "Copied!",
+      "trust.guide_title": "First time installing on Windows? (SmartScreen notice)",
+      "trust.guide_desc": "As a newly compiled independent launcher without a paid commercial certificate, Windows Defender SmartScreen shows a preventive prompt on first run.",
+      "trust.step1": "Click \"More info\" in the blue Windows prompt.",
+      "trust.step2": "Click \"Run anyway\" to complete the installation.",
+
       "showcase.kicker": "App Preview",
       "showcase.title": "Explore Multibrary Up Close",
       "showcase.subtitle": "Browse 12 real interface screenshots: unified library, progressive prestige, dynamic themes, and Kinguin deals.",
@@ -72,6 +81,15 @@
       "hero.subtitle": "Multibrary unifica tus bibliotecas de Steam, Epic Games, GOG, Battle.net y Xbox en un lanzador rápido y privado con control de backlog, actividad social en vivo y seguimiento de precios reales en EUR en Kinguin.",
       "hero.ctaDownload": "Descargar para Windows",
       "hero.ctaFeatures": "Explorar funciones",
+
+      "trust.virustotal": "0/72 detecc. — VirusTotal",
+      "trust.sha_label": "SHA-256:",
+      "trust.copy": "Copiar",
+      "trust.copied": "¡Copiado!",
+      "trust.guide_title": "¿Primera vez instalando en Windows? (Aviso SmartScreen)",
+      "trust.guide_desc": "Al tratarse de un lanzador independiente recién compilado sin firma comercial de pago, Windows Defender SmartScreen muestra un aviso preventivo la primera vez.",
+      "trust.step1": "Pulsa en \"Más información\" en la ventana azul de Windows.",
+      "trust.step2": "Pulsa en \"Ejecutar de todas formas\" para completar la instalación.",
 
       "showcase.kicker": "Vista Previa de la App",
       "showcase.title": "Explora Multibrary por dentro",
@@ -133,6 +151,15 @@
       "hero.ctaDownload": "Baixar para Windows",
       "hero.ctaFeatures": "Explorar recursos",
 
+      "trust.virustotal": "0/72 detecções — VirusTotal",
+      "trust.sha_label": "SHA-256:",
+      "trust.copy": "Copiar",
+      "trust.copied": "Copiado!",
+      "trust.guide_title": "Primeira vez instalando no Windows? (Aviso do SmartScreen)",
+      "trust.guide_desc": "Por ser um launcher independente recém-compilado sem certificado comercial pago, o Windows Defender SmartScreen exibe um aviso preventivo na primeira execução.",
+      "trust.step1": "Clique em \"Mais informações\" na janela azul do Windows.",
+      "trust.step2": "Clique em \"Executar assim mesmo\" para concluir a instalação.",
+
       "showcase.kicker": "Prévia do App",
       "showcase.title": "Explore o Multibrary por dentro",
       "showcase.subtitle": "Navegue por 12 capturas reais da interface: biblioteca unificada, prestígio evolutivo, temas dinâmicos e ofertas na Kinguin.",
@@ -192,6 +219,15 @@
       "hero.subtitle": "Multibrary réunit vos bibliothèques Steam, Epic Games, GOG, Battle.net et Xbox dans un lanceur rapide et respectueux de votre vie privée, avec suivi de backlog, présence sociale en direct et tarifs EUR en temps réel sur Kinguin.",
       "hero.ctaDownload": "Télécharger pour Windows",
       "hero.ctaFeatures": "Découvrir les fonctionnalités",
+
+      "trust.virustotal": "0/72 détections — VirusTotal",
+      "trust.sha_label": "SHA-256 :",
+      "trust.copy": "Copier",
+      "trust.copied": "Copié !",
+      "trust.guide_title": "Première installation sous Windows ? (Avertissement SmartScreen)",
+      "trust.guide_desc": "S'agissant d'un lanceur indépendant récemment compilé sans certificat commercial payant, Windows Defender SmartScreen affiche un message préventif au premier lancement.",
+      "trust.step1": "Cliquez sur « Informations complémentaires » dans la fenêtre bleue de Windows.",
+      "trust.step2": "Cliquez sur « Exécuter quand même » pour terminer l'installation.",
 
       "showcase.kicker": "Aperçu de l'Application",
       "showcase.title": "Découvrez Multibrary en images",
@@ -253,6 +289,15 @@
       "hero.ctaDownload": "Für Windows herunterladen",
       "hero.ctaFeatures": "Funktionen entdecken",
 
+      "trust.virustotal": "0/72 Erkennungen — VirusTotal",
+      "trust.sha_label": "SHA-256:",
+      "trust.copy": "Kopieren",
+      "trust.copied": "Kopiert!",
+      "trust.guide_title": "Erste Installation unter Windows? (SmartScreen-Hinweis)",
+      "trust.guide_desc": "Da es sich um einen frisch kompilierten, unabhängigen Launcher ohne kostenpflichtiges kommerzielles Zertifikat handelt, zeigt Windows Defender SmartScreen beim ersten Start einen Warnhinweis an.",
+      "trust.step1": "Klicke im blauen Windows-Fenster auf „Weitere Informationen“.",
+      "trust.step2": "Klicke auf „Trotzdem ausführen“, um die Installation abzuschließen.",
+
       "showcase.kicker": "App-Vorschau",
       "showcase.title": "Entdecke Multibrary im Detail",
       "showcase.subtitle": "Sieh dir 12 echte Screenshots der Oberfläche an: vereinte Bibliothek, Prestige-Ränge, dynamische Themes und Kinguin-Angebote.",
@@ -313,6 +358,15 @@
       "hero.ctaDownload": "Scarica per Windows",
       "hero.ctaFeatures": "Esplora le funzioni",
 
+      "trust.virustotal": "0/72 rilevamenti — VirusTotal",
+      "trust.sha_label": "SHA-256:",
+      "trust.copy": "Copia",
+      "trust.copied": "Copiato!",
+      "trust.guide_title": "Prima installazione su Windows? (Avviso SmartScreen)",
+      "trust.guide_desc": "Trattandosi di un launcher indipendente appena compilato senza firma commerciale a pagamento, Windows Defender SmartScreen mostra un avviso preventivo al primo avvio.",
+      "trust.step1": "Clicca su \"Ulteriori informazioni\" nella finestra blu di Windows.",
+      "trust.step2": "Clicca su \"Esegui comunque\" per completare l'installazione.",
+
       "showcase.kicker": "Anteprima dell'App",
       "showcase.title": "Esplora Multibrary da vicino",
       "showcase.subtitle": "Sfoglia 12 schermate reali dell'interfaccia: libreria unificata, prestigio evolutivo, temi dinamici e offerte Kinguin.",
@@ -372,6 +426,15 @@
       "hero.subtitle": "MultibraryはSteam、Epic Games、GOG、Battle.net、Xboxのライブラリを高速でプライバシー重視のデスクトップランチャーに統合し、積みゲー管理・フレンドのリアルタイム状況・Kinguinの最新ユーロ価格を提供します。",
       "hero.ctaDownload": "Windows版をダウンロード",
       "hero.ctaFeatures": "機能を見る",
+
+      "trust.virustotal": "0/72 検出なし — VirusTotal",
+      "trust.sha_label": "SHA-256:",
+      "trust.copy": "コピー",
+      "trust.copied": "コピー完了!",
+      "trust.guide_title": "Windowsで初めてインストールする場合（SmartScreen通知）",
+      "trust.guide_desc": "有償の商用署名証明書を持たない独立開発・新規ビルドのランチャーであるため、初回起動時にWindows Defender SmartScreenの保護警告が表示される場合があります。",
+      "trust.step1": "Windowsの青い警告ウィンドウで「詳細情報」をクリックします。",
+      "trust.step2": "「実行」をクリックしてインストールを完了してください。",
 
       "showcase.kicker": "アプリプレビュー",
       "showcase.title": "Multibraryの画面をチェック",
@@ -702,6 +765,63 @@
     setActiveSlide(0);
   }
 
+  function initTrustVerification() {
+    var copyBtn = document.getElementById("copy-sha-btn");
+    var shaEl = document.getElementById("release-sha256");
+    var copyLabel = document.getElementById("copy-sha-label");
+    if (!copyBtn || !shaEl || !copyLabel) return;
+
+    var resetTimer = null;
+
+    function getActiveDict() {
+      var currentLang = document.documentElement.lang || "en";
+      return TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+    }
+
+    function markCopied() {
+      var dict = getActiveDict();
+      copyBtn.classList.add("is-copied");
+      copyLabel.setAttribute("data-i18n", "trust.copied");
+      copyLabel.textContent = dict["trust.copied"] || "Copied!";
+      if (resetTimer !== null && typeof clearTimeout === "function") {
+        clearTimeout(resetTimer);
+      }
+      resetTimer = setTimeout(function () {
+        var latestDict = getActiveDict();
+        copyBtn.classList.remove("is-copied");
+        copyLabel.setAttribute("data-i18n", "trust.copy");
+        copyLabel.textContent = latestDict["trust.copy"] || "Copy";
+      }, 1800);
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.className = "sr-only-copy";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        if (document.execCommand("copy")) {
+          markCopied();
+        }
+      } catch (_) {}
+      document.body.removeChild(ta);
+    }
+
+    copyBtn.addEventListener("click", function () {
+      var hashText = (shaEl.textContent || "").trim();
+      if (!hashText) return;
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(hashText).then(markCopied, function () {
+          fallbackCopy(hashText);
+        });
+      } else {
+        fallbackCopy(hashText);
+      }
+    });
+  }
+
   // Synchronous pre-paint anti-FOUC setup before <body> is parsed
   var initialLang = detectInitialLanguage();
   var failsafeTimer = null;
@@ -723,6 +843,7 @@
 
   function hydrateDom() {
     initShowcase();
+    initTrustVerification();
     applyTranslations(initialLang, false);
     var selectEl = document.getElementById("lang-select");
     if (selectEl) {
