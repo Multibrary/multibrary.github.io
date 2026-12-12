@@ -13,7 +13,7 @@
       "hero.ctaDownload": "Download for Windows",
       "hero.ctaFeatures": "Explore Features",
 
-      "trust.virustotal": "61/61 clean — VirusTotal",
+      "trust.virustotal": "0/61 detections — VirusTotal",
       "trust.sha_label": "SHA-256:",
       "trust.copy": "Copy",
       "trust.copied": "Copied!",
@@ -82,7 +82,7 @@
       "hero.ctaDownload": "Descargar para Windows",
       "hero.ctaFeatures": "Explorar funciones",
 
-      "trust.virustotal": "61/61 limpio — VirusTotal",
+      "trust.virustotal": "0/61 detecciones — VirusTotal",
       "trust.sha_label": "SHA-256:",
       "trust.copy": "Copiar",
       "trust.copied": "¡Copiado!",
@@ -151,7 +151,7 @@
       "hero.ctaDownload": "Baixar para Windows",
       "hero.ctaFeatures": "Explorar recursos",
 
-      "trust.virustotal": "61/61 limpo — VirusTotal",
+      "trust.virustotal": "0/61 detecções — VirusTotal",
       "trust.sha_label": "SHA-256:",
       "trust.copy": "Copiar",
       "trust.copied": "Copiado!",
@@ -220,7 +220,7 @@
       "hero.ctaDownload": "Télécharger pour Windows",
       "hero.ctaFeatures": "Découvrir les fonctionnalités",
 
-      "trust.virustotal": "61/61 sain — VirusTotal",
+      "trust.virustotal": "0/61 détections — VirusTotal",
       "trust.sha_label": "SHA-256 :",
       "trust.copy": "Copier",
       "trust.copied": "Copié !",
@@ -289,7 +289,7 @@
       "hero.ctaDownload": "Für Windows herunterladen",
       "hero.ctaFeatures": "Funktionen entdecken",
 
-      "trust.virustotal": "61/61 sauber — VirusTotal",
+      "trust.virustotal": "0/61 Erkennungen — VirusTotal",
       "trust.sha_label": "SHA-256:",
       "trust.copy": "Kopieren",
       "trust.copied": "Kopiert!",
@@ -358,7 +358,7 @@
       "hero.ctaDownload": "Scarica per Windows",
       "hero.ctaFeatures": "Esplora le funzioni",
 
-      "trust.virustotal": "61/61 pulito — VirusTotal",
+      "trust.virustotal": "0/61 rilevamenti — VirusTotal",
       "trust.sha_label": "SHA-256:",
       "trust.copy": "Copia",
       "trust.copied": "Copiato!",
@@ -427,7 +427,7 @@
       "hero.ctaDownload": "Windows版をダウンロード",
       "hero.ctaFeatures": "機能を見る",
 
-      "trust.virustotal": "61/61 問題なし — VirusTotal",
+      "trust.virustotal": "0/61 検出なし — VirusTotal",
       "trust.sha_label": "SHA-256:",
       "trust.copy": "コピー",
       "trust.copied": "コピー完了!",
