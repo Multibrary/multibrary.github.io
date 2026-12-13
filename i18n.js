@@ -6,7 +6,7 @@
     en: {
       "meta.title": "Multibrary — Unified PC Game Launcher & Kinguin Deals Tracker",
       "meta.description": "Organize your Steam, Epic, GOG, Battle.net, and Xbox games in one place, track your backlog, and browse live Kinguin digital key deals.",
-      "header.badge": "PC Desktop Launcher · v0.2.1",
+      "header.badge": "PC Desktop Launcher · v0.2.2",
       "header.langAria": "Select language",
       "hero.title": "All Your PC Games & Kinguin Deals in One Place",
       "hero.subtitle": "Multibrary unifies your Steam, Epic Games, GOG, Battle.net, and Xbox libraries into a fast, privacy-first desktop launcher with backlog tracking, live social presence, and real-time EUR deal tracking on Kinguin.",
@@ -75,7 +75,7 @@
     es: {
       "meta.title": "Multibrary — Lanzador Universal de PC y Ofertas en Kinguin",
       "meta.description": "Organiza tus juegos de Steam, Epic, GOG, Battle.net y Xbox en un solo lugar, controla tu backlog y descubre ofertas reales de claves digitales en Kinguin.",
-      "header.badge": "Lanzador de Escritorio PC · v0.2.1",
+      "header.badge": "Lanzador de Escritorio PC · v0.2.2",
       "header.langAria": "Seleccionar idioma",
       "hero.title": "Todos tus juegos de PC y ofertas de Kinguin en un solo lugar",
       "hero.subtitle": "Multibrary unifica tus bibliotecas de Steam, Epic Games, GOG, Battle.net y Xbox en un lanzador rápido y privado con control de backlog, actividad social en vivo y seguimiento de precios reales en EUR en Kinguin.",
@@ -144,7 +144,7 @@
     pt: {
       "meta.title": "Multibrary — Launcher Unificado para PC e Ofertas na Kinguin",
       "meta.description": "Organize seus jogos do Steam, Epic, GOG, Battle.net e Xbox em um só lugar, acompanhe seu backlog e encontre ofertas reais na Kinguin.",
-      "header.badge": "Launcher de Desktop PC · v0.2.1",
+      "header.badge": "Launcher de Desktop PC · v0.2.2",
       "header.langAria": "Selecionar idioma",
       "hero.title": "Todos os seus jogos de PC e ofertas da Kinguin em um só lugar",
       "hero.subtitle": "O Multibrary unifica suas bibliotecas do Steam, Epic Games, GOG, Battle.net e Xbox em um launcher rápido e focado em privacidade, com controle de backlog, presença social ao vivo e preços em EUR em tempo real na Kinguin.",
@@ -213,7 +213,7 @@
     fr: {
       "meta.title": "Multibrary — Lanceur PC Unifié & Bons Plans Kinguin",
       "meta.description": "Regroupez vos jeux Steam, Epic, GOG, Battle.net et Xbox au même endroit, gérez votre backlog et suivez les offres de clés PC sur Kinguin.",
-      "header.badge": "Lanceur Bureau PC · v0.2.1",
+      "header.badge": "Lanceur Bureau PC · v0.2.2",
       "header.langAria": "Choisir la langue",
       "hero.title": "Tous vos jeux PC et offres Kinguin au même endroit",
       "hero.subtitle": "Multibrary réunit vos bibliothèques Steam, Epic Games, GOG, Battle.net et Xbox dans un lanceur rapide et respectueux de votre vie privée, avec suivi de backlog, présence sociale en direct et tarifs EUR en temps réel sur Kinguin.",
@@ -282,7 +282,7 @@
     de: {
       "meta.title": "Multibrary — Einheitlicher PC-Launcher & Kinguin-Angebote",
       "meta.description": "Verwalte Steam-, Epic-, GOG-, Battle.net- und Xbox-Spiele an einem Ort, verfolge dein Backlog und entdecke aktuelle Kinguin-Keys.",
-      "header.badge": "PC-Desktop-Launcher · v0.2.1",
+      "header.badge": "PC-Desktop-Launcher · v0.2.2",
       "header.langAria": "Sprache auswählen",
       "hero.title": "Alle deine PC-Spiele & Kinguin-Deals an einem Ort",
       "hero.subtitle": "Multibrary vereint deine Bibliotheken von Steam, Epic Games, GOG, Battle.net und Xbox in einem schnellen, datenschutzfreundlichen Desktop-Launcher mit Backlog-Tracking, Live-Freundesstatus und aktuellen EUR-Preisen auf Kinguin.",
@@ -351,7 +351,7 @@
     it: {
       "meta.title": "Multibrary — Launcher PC Unificato e Offerte Kinguin",
       "meta.description": "Organizza i tuoi giochi Steam, Epic, GOG, Battle.net e Xbox in un unico posto, gestisci il backlog e scopri offerte reali su Kinguin.",
-      "header.badge": "Launcher Desktop PC · v0.2.1",
+      "header.badge": "Launcher Desktop PC · v0.2.2",
       "header.langAria": "Seleziona la lingua",
       "hero.title": "Tutti i tuoi giochi PC e le offerte Kinguin in un unico posto",
       "hero.subtitle": "Multibrary unifica le tue librerie Steam, Epic Games, GOG, Battle.net e Xbox in un launcher veloce e attento alla privacy, con gestione del backlog, presenza social dal vivo e prezzi in EUR aggiornati su Kinguin.",
@@ -420,7 +420,7 @@
     ja: {
       "meta.title": "Multibrary — 統合PCゲームランチャー＆Kinguinセール情報",
       "meta.description": "Steam・Epic・GOG・Battle.net・XboxのPCゲームを一元管理し、積みゲー整理やKinguinのリアルタイム割引情報をチェック。",
-      "header.badge": "PCデスクトップランチャー · v0.2.1",
+      "header.badge": "PCデスクトップランチャー · v0.2.2",
       "header.langAria": "言語を選択",
       "hero.title": "すべてのPCゲームとKinguinのセールをひとつの場所に",
       "hero.subtitle": "MultibraryはSteam、Epic Games、GOG、Battle.net、Xboxのライブラリを高速でプライバシー重視のデスクトップランチャーに統合し、積みゲー管理・フレンドのリアルタイム状況・Kinguinの最新ユーロ価格を提供します。",
@@ -513,6 +513,12 @@
     return "en";
   }
 
+  var LATEST_RELEASE_API_URL =
+    "https://api.github.com/repos/ElColegaDevJr/multibrary-releases/releases/latest";
+  var ALLOWED_RELEASE_DOWNLOAD_PREFIX =
+    "https://github.com/ElColegaDevJr/multibrary-releases/releases/download/";
+  var activeReleaseTag = "v0.2.2";
+
   function applyTranslations(lang, persist) {
     var active = TRANSLATIONS[lang] ? lang : "en";
     var dict = TRANSLATIONS[active];
@@ -529,7 +535,11 @@
       var el = nodes[i];
       var key = el.getAttribute("data-i18n");
       if (key && dict[key]) {
-        el.textContent = dict[key];
+        var textVal = dict[key];
+        if (key === "header.badge" && activeReleaseTag) {
+          textVal = textVal.replace(/v\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?/i, activeReleaseTag);
+        }
+        el.textContent = textVal;
       }
     }
 
@@ -841,10 +851,103 @@
     apply: applyTranslations
   };
 
+  function isMsiDownloadAssetName(rawName) {
+    if (typeof rawName !== "string") return false;
+    var lower = rawName.trim().toLowerCase();
+    return lower.endsWith(".msi") && !lower.endsWith(".sig");
+  }
+
+  function applyLatestReleaseMetadata(data) {
+    if (!data || typeof data !== "object") return;
+
+    var rawTag = typeof data.tag_name === "string" ? data.tag_name.trim() : "";
+    if (/^v?\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$/i.test(rawTag)) {
+      activeReleaseTag = rawTag.charAt(0).toLowerCase() === "v" ? rawTag : "v" + rawTag;
+      var currentLang = document.documentElement.lang || initialLang || "en";
+      var dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      var badgeEl =
+        document.getElementById("header-version-badge") ||
+        document.querySelector('[data-i18n="header.badge"]');
+      if (badgeEl && dict["header.badge"]) {
+        badgeEl.textContent = dict["header.badge"].replace(
+          /v\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?/i,
+          activeReleaseTag
+        );
+      }
+    }
+
+    var assets = Array.isArray(data.assets) ? data.assets : [];
+    var msiAsset = null;
+    for (var i = 0; i < assets.length; i++) {
+      var candidate = assets[i];
+      if (!candidate || typeof candidate !== "object") continue;
+      if (isMsiDownloadAssetName(candidate.name)) {
+        msiAsset = candidate;
+        break;
+      }
+    }
+
+    if (!msiAsset) return;
+
+    var downloadUrl =
+      typeof msiAsset.browser_download_url === "string"
+        ? msiAsset.browser_download_url.trim()
+        : "";
+    var downloadBtn = document.getElementById("hero-download-btn");
+    if (
+      downloadBtn &&
+      downloadUrl.indexOf(ALLOWED_RELEASE_DOWNLOAD_PREFIX) === 0
+    ) {
+      downloadBtn.setAttribute("href", downloadUrl);
+    }
+
+    var rawDigest = typeof msiAsset.digest === "string" ? msiAsset.digest.trim() : "";
+    var shaMatch = /^sha256:([0-9a-f]{64})$/i.exec(rawDigest);
+    if (shaMatch) {
+      var shaHex = shaMatch[1].toLowerCase();
+      var shaEl = document.getElementById("release-sha256");
+      if (shaEl) {
+        shaEl.textContent = shaHex;
+        shaEl.setAttribute("title", shaHex);
+      }
+      var vtLink = document.getElementById("vt-report-link");
+      if (vtLink) {
+        vtLink.setAttribute(
+          "href",
+          "https://www.virustotal.com/gui/file/" + shaHex
+        );
+      }
+    }
+  }
+
+  function initLatestReleaseResolver() {
+    if (typeof fetch !== "function") return;
+    try {
+      fetch(LATEST_RELEASE_API_URL, {
+        headers: { Accept: "application/vnd.github+json" }
+      })
+        .then(function (res) {
+          if (!res || !res.ok) return null;
+          return res.json();
+        })
+        .then(function (payload) {
+          if (payload) {
+            applyLatestReleaseMetadata(payload);
+          }
+        })
+        .catch(function () {
+          // Keep static v0.2.2 fallback cleanly if GitHub API is unreachable
+        });
+    } catch (_) {
+      // Keep static fallback cleanly
+    }
+  }
+
   function hydrateDom() {
     initShowcase();
     initTrustVerification();
     applyTranslations(initialLang, false);
+    initLatestReleaseResolver();
     var selectEl = document.getElementById("lang-select");
     if (selectEl) {
       selectEl.addEventListener("change", function () {

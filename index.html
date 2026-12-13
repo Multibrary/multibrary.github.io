@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none';"
   />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Multibrary — Unified PC Game Launcher &amp; Kinguin Deals Tracker</title>
@@ -18,7 +18,7 @@
     <header>
       <div class="logo">MULTIBRARY</div>
       <div class="header-actions">
-        <span class="badge" data-i18n="header.badge">PC Desktop Launcher · v0.2.1</span>
+        <span id="header-version-badge" class="badge" data-i18n="header.badge">PC Desktop Launcher · v0.2.2</span>
         <label class="lang-picker" for="lang-select">
           <span aria-hidden="true">🌐</span>
           <select id="lang-select" class="lang-select" aria-label="Select language">
@@ -43,8 +43,9 @@
         </p>
         <div class="cta-group">
           <a
+            id="hero-download-btn"
             class="btn btn-primary"
-            href="https://github.com/ElColegaDevJr/multibrary-releases/releases/download/v0.2.1/Multibrary_0.2.1_x64_en-US.msi"
+            href="https://github.com/ElColegaDevJr/multibrary-releases/releases/download/v0.2.2/Multibrary_0.2.2_x64_en-US.msi"
             target="_blank"
             rel="noopener noreferrer"
             data-i18n="hero.ctaDownload"
@@ -61,7 +62,7 @@
             <a
               class="vt-badge"
               id="vt-report-link"
-              href="https://www.virustotal.com/gui/file/c07ac196b6e4d47911287c46659092f9121e80525a137fca8980a59eb57aac7e"
+              href="https://www.virustotal.com/gui/file/d3cf3c6e7b10dfca41dcfe898392531f0e563f7790f1dfc65b57d944b74cb827"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -77,8 +78,8 @@
               <code
                 id="release-sha256"
                 class="sha-value"
-                title="c07ac196b6e4d47911287c46659092f9121e80525a137fca8980a59eb57aac7e"
-              >c07ac196b6e4d47911287c46659092f9121e80525a137fca8980a59eb57aac7e</code>
+                title="d3cf3c6e7b10dfca41dcfe898392531f0e563f7790f1dfc65b57d944b74cb827"
+              >d3cf3c6e7b10dfca41dcfe898392531f0e563f7790f1dfc65b57d944b74cb827</code>
               <button type="button" id="copy-sha-btn" class="sha-copy-btn">
                 <span id="copy-sha-label" data-i18n="trust.copy">Copy</span>
               </button>
