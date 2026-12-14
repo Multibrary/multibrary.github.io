@@ -70,7 +70,33 @@
       "feat.6.title": "Native, Lightweight & 7 Languages",
       "feat.6.desc": "Powered by Tauri and Rust for minimal memory footprint on Windows, local-first storage, and instant support in 7 languages.",
 
-      "footer.copy": "Multibrary © 2026 · Built by ElColegaDevJr · Kinguin deal links may include affiliate partnerships at no extra cost to users."
+      "footer.copy": "Multibrary © 2026 · Built by ElColegaDevJr · Kinguin deal links may include affiliate partnerships at no extra cost to users.",
+      "footer.privacy": "Privacy Policy",
+      "footer.home": "Home",
+
+      "privacy.metaTitle": "Privacy Policy — Multibrary",
+      "privacy.metaDescription": "Privacy policy for Multibrary PC desktop launcher and multibrary.github.io: local library scanning, minimal Supabase telemetry, affiliate links, user rights, and contact.",
+      "privacy.backHome": "← Back to Multibrary Home",
+      "privacy.updated": "Last updated: December 2026",
+      "privacy.title": "Privacy Policy",
+      "privacy.intro": "Multibrary (desktop application for Windows and official website multibrary.github.io) is developed by ElColegaDevJr with a local-first architecture designed to respect your privacy.",
+      "privacy.s1.title": "1. Local Game Library Scanning",
+      "privacy.s1.body": "Detection of installed games (Steam, Epic Games, GOG, Battle.net, EA App, Ubisoft Connect, Xbox, and manually added executables) happens exclusively on your local Windows device.",
+      "privacy.s1.item1": "Local file paths, executable names, playtime counters, and private game lists stay in your local app storage and are never uploaded to external servers or sold.",
+      "privacy.s1.item2": "Custom local artwork (covers and banners) picked from your computer stays locally on your device unless you explicitly sign in and upload custom profile images.",
+      "privacy.s2.title": "2. Minimal Telemetry & Cloud Services (Supabase)",
+      "privacy.s2.body": "Multibrary uses Supabase strictly to operate optional cloud features and lightweight operational metrics:",
+      "privacy.s2.item1": "Update & compatibility metrics: the app generates a random anonymous installation identifier stored locally and sends the app version and OS platform to Supabase so the developer can track launcher updates.",
+      "privacy.s2.item2": "Aggregated deal click counts: basic click counters on external store offers without capturing personal browsing history.",
+      "privacy.s2.item3": "Optional account sign-in (Google, Discord, or Steam): only used if you choose to authenticate to synchronize your public profile, friends list, and avatar/banner customization. Multibrary does not sell, rent, or transfer personal data to third-party data brokers.",
+      "privacy.s3.title": "3. Affiliate & External Store Links",
+      "privacy.s3.body": "Deal links displayed inside the application and on multibrary.github.io (such as Kinguin digital key deals via the Awin affiliate network) may include affiliate tracking parameters that earn a commission at zero extra cost to you. Clicking an external store or release link opens a third-party website governed by its own privacy policy.",
+      "privacy.s4.title": "4. Public Release & Catalog Requests",
+      "privacy.s4.body": "To check for application updates and fetch verified pricing catalogs, Multibrary performs read-only HTTPS requests to public GitHub endpoints (github.com and api.github.com). Standard technical connection headers (such as IP address handled by GitHub/Cloudflare infrastructure) apply only for delivering the requested content.",
+      "privacy.s5.title": "5. User Rights & Developer Contact",
+      "privacy.s5.body": "You can use Multibrary offline in guest mode at any time without creating an account. If you signed in with an optional cloud profile, you may request information about or deletion of your cloud profile data at any time via the official channels below:",
+      "privacy.s5.emailLabel": "Developer email:",
+      "privacy.s5.githubLabel": "Official developer profile:"
     },
     es: {
       "meta.title": "Multibrary — Lanzador Universal de PC y Ofertas en Kinguin",
@@ -139,7 +165,33 @@
       "feat.6.title": "Nativo, Ligero y en 7 Idiomas",
       "feat.6.desc": "Desarrollado con Tauri y Rust para consumir el mínimo en Windows, con datos locales primero y traducción completa en 7 idiomas.",
 
-      "footer.copy": "Multibrary © 2026 · Creado por ElColegaDevJr · Los enlaces de Kinguin pueden incluir afiliación sin coste adicional para el usuario."
+      "footer.copy": "Multibrary © 2026 · Creado por ElColegaDevJr · Los enlaces de Kinguin pueden incluir afiliación sin coste adicional para el usuario.",
+      "footer.privacy": "Política de privacidad",
+      "footer.home": "Inicio",
+
+      "privacy.metaTitle": "Política de privacidad — Multibrary",
+      "privacy.metaDescription": "Política de privacidad de Multibrary y multibrary.github.io: escaneo local de bibliotecas, telemetría mínima en Supabase, enlaces de afiliado, derechos y contacto.",
+      "privacy.backHome": "← Volver a la página principal de Multibrary",
+      "privacy.updated": "Última actualización: Diciembre 2026",
+      "privacy.title": "Política de privacidad",
+      "privacy.intro": "Multibrary (aplicación de escritorio para Windows y web oficial multibrary.github.io) es desarrollada por ElColegaDevJr bajo una arquitectura local-first diseñada para proteger tu privacidad.",
+      "privacy.s1.title": "1. Lectura local de bibliotecas de juegos",
+      "privacy.s1.body": "El escaneo y detección de tus juegos instalados (Steam, Epic Games, GOG, Battle.net, EA App, Ubisoft Connect, Xbox y ejecutables .exe añadidos manualmente) se realiza exclusivamente en tu equipo:",
+      "privacy.s1.item1": "No se suben rutas de archivos de tu PC, ubicaciones de ejecutables ni tus listas privadas de juegos instalados a servidores externos.",
+      "privacy.s1.item2": "Las carátulas o banners locales seleccionados desde tu ordenador permanecen almacenados localmente, salvo las imágenes de perfil que subas de forma voluntaria tras iniciar sesión.",
+      "privacy.s2.title": "2. Telemetría mínima y servicios en la nube (Supabase)",
+      "privacy.s2.body": "Multibrary utiliza Supabase únicamente para habilitar funciones opcionales en la nube y métricas básicas de funcionamiento:",
+      "privacy.s2.item1": "Comprobación de versión y actualizaciones: la aplicación genera un identificador aleatorio de instalación local y registra la versión activa del lanzador y sistema operativo para verificar la adopción de actualizaciones.",
+      "privacy.s2.item2": "Métricas agregadas de clics en ofertas: conteo básico de salidas hacia ofertas de tiendas sin rastrear tu historial de navegación.",
+      "privacy.s2.item3": "Inicio de sesión opcional (Google, Discord o Steam): solo se utiliza si decides crear o vincular una cuenta para sincronizar tu perfil, amigos o cosméticos. No vendemos ni cedemos datos personales a terceros.",
+      "privacy.s3.title": "3. Enlaces de afiliado y tiendas externas",
+      "privacy.s3.body": "Algunos enlaces de ofertas mostrados en Multibrary y en esta web (como claves digitales en Kinguin a través de la red de afiliación Awin) pueden incluir parámetros de afiliado que generan una comisión sin ningún coste adicional para ti. Al abrir estos enlaces accedes a sitios externos sujetos a sus propias políticas de privacidad.",
+      "privacy.s4.title": "4. Consultas de lanzamientos y catálogo",
+      "privacy.s4.body": "Para comprobar nuevas versiones del instalador y consultar catálogos públicos de precios, Multibrary realiza peticiones HTTPS de solo lectura a GitHub (github.com y api.github.com), sujetas únicamente al tratamiento técnico estándar necesario para entregar los archivos.",
+      "privacy.s5.title": "5. Derechos del usuario y contacto del desarrollador",
+      "privacy.s5.body": "Puedes utilizar Multibrary en modo invitado local sin iniciar sesión. Si utilizas una cuenta opcional en la nube, puedes solicitar información o la eliminación completa de tus datos de perfil en cualquier momento escribiendo a través de los canales oficiales:",
+      "privacy.s5.emailLabel": "Correo de contacto:",
+      "privacy.s5.githubLabel": "Perfil oficial del desarrollador:"
     },
     pt: {
       "meta.title": "Multibrary — Launcher Unificado para PC e Ofertas na Kinguin",
@@ -208,7 +260,9 @@
       "feat.6.title": "Nativo, Leve e em 7 Idiomas",
       "feat.6.desc": "Desenvolvido em Tauri e Rust para baixo consumo no Windows, armazenamento local-first e tradução completa em 7 idiomas.",
 
-      "footer.copy": "Multibrary © 2026 · Desenvolvido por ElColegaDevJr · Links da Kinguin podem incluir parcerias de afiliados sem custo adicional para os usuários."
+      "footer.copy": "Multibrary © 2026 · Desenvolvido por ElColegaDevJr · Links da Kinguin podem incluir parcerias de afiliados sem custo adicional para os usuários.",
+      "footer.privacy": "Política de Privacidade",
+      "footer.home": "Início"
     },
     fr: {
       "meta.title": "Multibrary — Lanceur PC Unifié & Bons Plans Kinguin",
@@ -277,7 +331,9 @@
       "feat.6.title": "Natif, Léger et en 7 Langues",
       "feat.6.desc": "Propulsé par Tauri et Rust pour une empreinte mémoire minimale sous Windows, stockage local-first et traduction complète en 7 langues.",
 
-      "footer.copy": "Multibrary © 2026 · Créé par ElColegaDevJr · Les liens Kinguin peuvent inclure des partenariats d'affiliation sans frais supplémentaires pour vous."
+      "footer.copy": "Multibrary © 2026 · Créé par ElColegaDevJr · Les liens Kinguin peuvent inclure des partenariats d'affiliation sans frais supplémentaires pour vous.",
+      "footer.privacy": "Politique de confidentialité",
+      "footer.home": "Accueil"
     },
     de: {
       "meta.title": "Multibrary — Einheitlicher PC-Launcher & Kinguin-Angebote",
@@ -346,7 +402,9 @@
       "feat.6.title": "Nativ, Leichtgewichtig & in 7 Sprachen",
       "feat.6.desc": "Mit Tauri und Rust für minimalen RAM-Bedarf unter Windows gebaut, Local-First-Daten und vollständige Unterstützung für 7 Sprachen.",
 
-      "footer.copy": "Multibrary © 2026 · Entwickelt von ElColegaDevJr · Kinguin-Links können Affiliate-Partnerschaften ohne Mehrkosten für dich enthalten."
+      "footer.copy": "Multibrary © 2026 · Entwickelt von ElColegaDevJr · Kinguin-Links können Affiliate-Partnerschaften ohne Mehrkosten für dich enthalten.",
+      "footer.privacy": "Datenschutzerklärung",
+      "footer.home": "Startseite"
     },
     it: {
       "meta.title": "Multibrary — Launcher PC Unificato e Offerte Kinguin",
@@ -415,7 +473,9 @@
       "feat.6.title": "Nativo, Leggero e in 7 Lingue",
       "feat.6.desc": "Realizzato con Tauri e Rust per un consumo minimo su Windows, archiviazione local-first e supporto completo in 7 lingue.",
 
-      "footer.copy": "Multibrary © 2026 · Creato da ElColegaDevJr · I link verso Kinguin possono includere affiliazioni senza costi aggiuntivi per l'utente."
+      "footer.copy": "Multibrary © 2026 · Creato da ElColegaDevJr · I link verso Kinguin possono includere affiliazioni senza costi aggiuntivi per l'utente.",
+      "footer.privacy": "Informativa sulla privacy",
+      "footer.home": "Home"
     },
     ja: {
       "meta.title": "Multibrary — 統合PCゲームランチャー＆Kinguinセール情報",
@@ -484,7 +544,9 @@
       "feat.6.title": "ネイティブ軽量設計・7言語対応",
       "feat.6.desc": "TauriとRustによる省メモリ動作、ローカルファースト設計、そして7言語の完全ローカライズに対応しています。",
 
-      "footer.copy": "Multibrary © 2026 · Developed by ElColegaDevJr · Kinguinのリンクにはユーザー負担なしのアフィリエイトが含まれる場合があります。"
+      "footer.copy": "Multibrary © 2026 · Developed by ElColegaDevJr · Kinguinのリンクにはユーザー負担なしのアフィリエイトが含まれる場合があります。",
+      "footer.privacy": "プライバシーポリシー",
+      "footer.home": "ホーム"
     }
   };
 
@@ -519,23 +581,40 @@
     "https://github.com/ElColegaDevJr/multibrary-releases/releases/download/";
   var activeReleaseTag = "v0.2.2";
 
+  function getPageMeta(dict) {
+    var pageType = document.documentElement.getAttribute("data-page");
+    var enDict = TRANSLATIONS.en;
+    if (pageType === "privacy") {
+      return {
+        title: dict["privacy.metaTitle"] || enDict["privacy.metaTitle"],
+        description: dict["privacy.metaDescription"] || enDict["privacy.metaDescription"]
+      };
+    }
+    return {
+      title: dict["meta.title"] || enDict["meta.title"],
+      description: dict["meta.description"] || enDict["meta.description"]
+    };
+  }
+
   function applyTranslations(lang, persist) {
     var active = TRANSLATIONS[lang] ? lang : "en";
     var dict = TRANSLATIONS[active];
+    var enDict = TRANSLATIONS.en;
+    var pageMeta = getPageMeta(dict);
     document.documentElement.lang = active;
-    document.title = dict["meta.title"];
+    document.title = pageMeta.title;
 
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute("content", dict["meta.description"]);
+      metaDesc.setAttribute("content", pageMeta.description);
     }
 
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var el = nodes[i];
       var key = el.getAttribute("data-i18n");
-      if (key && dict[key]) {
-        var textVal = dict[key];
+      var textVal = key ? dict[key] || enDict[key] : null;
+      if (textVal) {
         if (key === "header.badge" && activeReleaseTag) {
           textVal = textVal.replace(/v\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?/i, activeReleaseTag);
         }
@@ -842,7 +921,7 @@
     }, 1500);
   }
   document.documentElement.lang = initialLang;
-  document.title = TRANSLATIONS[initialLang]["meta.title"];
+  document.title = getPageMeta(TRANSLATIONS[initialLang]).title;
 
   window.__multibraryI18n = {
     supported: SUPPORTED,
