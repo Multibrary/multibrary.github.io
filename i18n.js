@@ -12,6 +12,9 @@
       "hero.subtitle": "Multibrary unifies your Steam, Epic Games, GOG, Battle.net, and Xbox libraries into a fast, privacy-first desktop launcher with backlog tracking, live social presence, and real-time EUR deal tracking on Kinguin.",
       "hero.ctaDownload": "Download for Windows",
       "hero.ctaFeatures": "Explore Features",
+      "download.store.label": "Get on Microsoft Store",
+      "download.github.label": "Download from GitHub Releases",
+      "download.channels.note": "Store vs. GitHub: The Microsoft Store version updates automatically through Windows after each certification, while the GitHub Releases installer includes the instant built-in auto-updater.",
 
       "trust.virustotal": "0/60 detections — VirusTotal",
       "trust.sha_label": "SHA-256:",
@@ -107,6 +110,9 @@
       "hero.subtitle": "Multibrary unifica tus bibliotecas de Steam, Epic Games, GOG, Battle.net y Xbox en un lanzador rápido y privado con control de backlog, actividad social en vivo y seguimiento de precios reales en EUR en Kinguin.",
       "hero.ctaDownload": "Descargar para Windows",
       "hero.ctaFeatures": "Explorar funciones",
+      "download.store.label": "Descargar en Microsoft Store",
+      "download.github.label": "Descargar en GitHub Releases",
+      "download.channels.note": "Store vs. GitHub: La versión de Microsoft Store se actualiza automáticamente mediante Windows tras cada certificación, mientras que la de GitHub incluye el auto-updater instantáneo integrado.",
 
       "trust.virustotal": "0/60 detecciones — VirusTotal",
       "trust.sha_label": "SHA-256:",
@@ -202,6 +208,9 @@
       "hero.subtitle": "O Multibrary unifica suas bibliotecas do Steam, Epic Games, GOG, Battle.net e Xbox em um launcher rápido e focado em privacidade, com controle de backlog, presença social ao vivo e preços em EUR em tempo real na Kinguin.",
       "hero.ctaDownload": "Baixar para Windows",
       "hero.ctaFeatures": "Explorar recursos",
+      "download.store.label": "Baixar na Microsoft Store",
+      "download.github.label": "Baixar no GitHub Releases",
+      "download.channels.note": "Store vs. GitHub: A versão da Microsoft Store atualiza automaticamente pelo Windows após cada certificação, enquanto a do GitHub inclui o atualizador automático instantâneo integrado.",
 
       "trust.virustotal": "0/60 detecções — VirusTotal",
       "trust.sha_label": "SHA-256:",
@@ -273,6 +282,9 @@
       "hero.subtitle": "Multibrary réunit vos bibliothèques Steam, Epic Games, GOG, Battle.net et Xbox dans un lanceur rapide et respectueux de votre vie privée, avec suivi de backlog, présence sociale en direct et tarifs EUR en temps réel sur Kinguin.",
       "hero.ctaDownload": "Télécharger pour Windows",
       "hero.ctaFeatures": "Découvrir les fonctionnalités",
+      "download.store.label": "Télécharger sur Microsoft Store",
+      "download.github.label": "Télécharger sur GitHub Releases",
+      "download.channels.note": "Store vs GitHub : La version Microsoft Store se met à jour automatiquement via Windows après chaque certification, tandis que celle de GitHub inclut la mise à jour automatique instantanée intégrée.",
 
       "trust.virustotal": "0/60 détections — VirusTotal",
       "trust.sha_label": "SHA-256 :",
@@ -344,6 +356,9 @@
       "hero.subtitle": "Multibrary vereint deine Bibliotheken von Steam, Epic Games, GOG, Battle.net und Xbox in einem schnellen, datenschutzfreundlichen Desktop-Launcher mit Backlog-Tracking, Live-Freundesstatus und aktuellen EUR-Preisen auf Kinguin.",
       "hero.ctaDownload": "Für Windows herunterladen",
       "hero.ctaFeatures": "Funktionen entdecken",
+      "download.store.label": "Im Microsoft Store laden",
+      "download.github.label": "Über GitHub Releases laden",
+      "download.channels.note": "Store vs. GitHub: Die Microsoft-Store-Version wird nach jeder Zertifizierung automatisch über Windows aktualisiert, während die GitHub-Version den sofortigen integrierten Auto-Updater enthält.",
 
       "trust.virustotal": "0/60 Erkennungen — VirusTotal",
       "trust.sha_label": "SHA-256:",
@@ -415,6 +430,9 @@
       "hero.subtitle": "Multibrary unifica le tue librerie Steam, Epic Games, GOG, Battle.net e Xbox in un launcher veloce e attento alla privacy, con gestione del backlog, presenza social dal vivo e prezzi in EUR aggiornati su Kinguin.",
       "hero.ctaDownload": "Scarica per Windows",
       "hero.ctaFeatures": "Esplora le funzioni",
+      "download.store.label": "Scarica da Microsoft Store",
+      "download.github.label": "Scarica da GitHub Releases",
+      "download.channels.note": "Store vs. GitHub: La versione di Microsoft Store si aggiorna automaticamente tramite Windows dopo ogni certificazione, mentre quella di GitHub include l'auto-updater istantaneo integrato.",
 
       "trust.virustotal": "0/60 rilevamenti — VirusTotal",
       "trust.sha_label": "SHA-256:",
@@ -486,6 +504,9 @@
       "hero.subtitle": "MultibraryはSteam、Epic Games、GOG、Battle.net、Xboxのライブラリを高速でプライバシー重視のデスクトップランチャーに統合し、積みゲー管理・フレンドのリアルタイム状況・Kinguinの最新ユーロ価格を提供します。",
       "hero.ctaDownload": "Windows版をダウンロード",
       "hero.ctaFeatures": "機能を見る",
+      "download.store.label": "Microsoft Store で入手",
+      "download.github.label": "GitHub Releases からダウンロード",
+      "download.channels.note": "Store版とGitHub版の違い：Microsoft Store版は審査完了後にWindows経由で自動更新され、GitHub版には即座に更新できる内蔵オートアップデーターが含まれます。",
 
       "trust.virustotal": "0/60 検出なし — VirusTotal",
       "trust.sha_label": "SHA-256:",
@@ -953,6 +974,15 @@
           activeReleaseTag
         );
       }
+    }
+
+    var rawReleaseUrl = typeof data.html_url === "string" ? data.html_url.trim() : "";
+    var githubChannelBtn = document.getElementById("download-github-btn");
+    if (
+      githubChannelBtn &&
+      rawReleaseUrl.indexOf("https://github.com/ElColegaDevJr/multibrary-releases/releases/tag/") === 0
+    ) {
+      githubChannelBtn.setAttribute("href", rawReleaseUrl);
     }
 
     var assets = Array.isArray(data.assets) ? data.assets : [];
